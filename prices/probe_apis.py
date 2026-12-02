@@ -1,40 +1,27 @@
-"""Temporary: check shapes of the price APIs (key never printed)."""
-import collections
+"""Temporary: check the 참가격 API shapes and the latest KAMIS month (key never printed)."""
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 
 KEY = os.environ['DATA_GO_KR_KEY']
 
 
-def call(base, params):
+def call(base, params, tries=4):
     q = urllib.parse.urlencode({**params, 'serviceKey': KEY, 'ServiceKey': KEY})
-    return urllib.request.urlopen(base + '?' + q, timeout=120).read().decode('utf-8', 'replace').replace(KEY, '***')
+    for i in range(tries):
+        try:
+            return urllib.request.urlopen(base + '?' + q, timeout=120).read().decode('utf-8', 'replace').replace(KEY, '***')
+        except Exception as e:
+            print('retry', i + 1, type(e).__name__)
+            time.sleep(5 * (i + 1))
+    raise RuntimeError('gave up')
 
 
 KM = 'https://apis.data.go.kr/B552845/perYearMonth/price'
-rows, page = [], 1
-while True:
-    d = json.loads(call(KM, {'pageNo': page, 'numOfRows': 1000, 'returnType': 'JSON', 'cond[exmn_ym::GTE]': '202610',
-                             'cond[exmn_ym::LTE]': '202610', 'cond[se_cd::EQ]': '01',
-                             'selectable': 'item_cd,item_nm,vrty_nm,grd_nm,sgg_cd,sgg_nm,unit,unit_sz,pmm_avgprc'}))
-    body = d['response']['body']
-    items = body['items']['item'] if body.get('items') else []
-    rows += items if isinstance(items, list) else [items]
-    if page * 1000 >= int(body['totalCount']):
-        break
-    page += 1
-print('===== KAMIS retail 202610 rows', len(rows))
-pairs = collections.Counter((r['item_cd'], r['item_nm'], r['vrty_nm']) for r in rows)
-print('pairs', len(pairs))
-print(' | '.join(f'{c}:{a}/{b}' for (c, a, b) in sorted(pairs)))
-print('cities', sorted({(r['sgg_cd'], r['sgg_nm']) for r in rows}))
-print('units sample', collections.Counter((r['unit'], r['unit_sz']) for r in rows).most_common(12))
-print('grades', collections.Counter(r['grd_nm'] for r in rows))
-
-for m in ['202501', '202606', '202611']:
+for m in ['202611', '202612']:
     d = json.loads(call(KM, {'pageNo': 1, 'numOfRows': 1, 'returnType': 'JSON', 'cond[exmn_ym::GTE]': m,
                              'cond[exmn_ym::LTE]': m, 'cond[se_cd::EQ]': '01'}))
     print('month', m, 'total', d['response']['body']['totalCount'])
@@ -42,10 +29,17 @@ for m in ['202501', '202606', '202611']:
 CG = 'https://apis.data.go.kr/B551919/ProductPriceInfoService/'
 x = call(CG + 'getProductPriceInfoSvc', {'goodInspectDay': '20261023'})
 print('===== 참가격 prices 20261023 chars', len(x), 'rows', x.count('<goodId>'))
-print(x[:900])
+print(x[:700])
+x = call(CG + 'getProductPriceInfoSvc', {'goodInspectDay': '20261120'})
+print('===== 참가격 prices 20261120 rows', x.count('<goodId>'))
 x = call(CG + 'getProductInfoSvc.do', {})
 names = re.findall(r'<goodName>([^<]*)</goodName>', x)
-print('===== 참가격 products', len(names), names[:10])
-print(x[:700])
+print('===== 참가격 products', len(names), names[:12])
+print(x[:900])
 x = call(CG + 'getStoreInfoSvc.do', {})
 print('===== stores', x.count('<entpId>'))
+print('area top codes', sorted(set(re.findall(r'<entpAreaCode>([^<]*)</entpAreaCode>', x))))
+x = call(CG + 'getStandardInfoSvc.do', {'classCode': 'AR'})
+print('areas', [(c, n) for c, n, h in re.findall(r'<code>([^<]*)</code>\s*<codeName>([^<]*)</codeName>\s*<highCode>([^<]*)</highCode>', x) if h == '020000000'])
+x = call(CG + 'getStandardInfoSvc.do', {'classCode': 'UT'})
+print('units', re.findall(r'<code>([^<]*)</code>\s*<codeName>([^<]*)</codeName>', x)[:20])
