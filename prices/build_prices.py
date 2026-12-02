@@ -16,8 +16,14 @@ Rules
     its name (g/ml/L/kg -> per100g; 개/개입/입/구/매/봉/캔/팩 -> perPiece). Per ingredient: median across products.
   - Both sources: KAMIS for fresh food; 참가격 for packaged goods (KAMIS codes 8xx are packaged).
   - manual rows fill ingredients no survey covers; they keep their own date and store.
+  - Regions (F121), only with the env var DATA_GO_KR_KEY (data.go.kr key, a GitHub Actions secret):
+      KAMIS comes from the monthly API (B552845/perYearMonth, 소매, the last 12 finished months, 22 cities mapped to
+      시·도); 전국 = per month the median over cities, then the 12-month median. 참가격 stores get their 시·도 from
+      the store API (B551919 getStoreInfoSvc). A region's value = the same rules over that region's rows; a region
+      needs MIN_REGION_ROWS observations. If an API call keeps failing, the build falls back to the files (전국 only)
+      and says so.
 Run
-  python build_prices.py [--chamga file.csv] [--kamis file.csv] [--out prices.json]
+  python build_prices.py [--chamga file.csv] [--kamis file.csv] [--out prices.json]   (DATA_GO_KR_KEY optional)
 Fails loudly (non-zero exit) on a download, parse or check problem; the old prices.json is then left as it was.
 """
 import argparse
@@ -30,6 +36,7 @@ import os
 import re
 import statistics
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -39,6 +46,81 @@ CHAMGA_PK, KAMIS_PK = '15083256', '15087482'
 GRADE_FALLBACK = ['상품', '中', '중품', 'M과', 'L과', '중멸', '大', '小', 'S과']
 COUNT_UNITS_KAMIS = {'개': 1, '마리': 1, '포기': 1, '장': 1, '묶음': 1, '봉': 1, '손': 2}
 COUNT_WORDS = '개입|개|입|구|매|봉|캔|팩|롤|인|번들|세트'
+MIN_REGION_ROWS = 3
+# KAMIS survey cities -> the app's 시·도 (price-map.ts REGIONS)
+CITY_REGION = {'서울': '서울', '부산': '부산', '대구': '대구', '인천': '인천', '광주': '광주', '대전': '대전', '울산': '울산',
+               '세종': '세종', '수원': '경기', '성남': '경기', '고양': '경기', '용인': '경기', '의정부': '경기', '춘천': '강원',
+               '강릉': '강원', '청주': '충북', '천안': '충남', '전주': '전북', '순천': '전남', '포항': '경북', '안동': '경북',
+               '창원': '경남', '제주': '제주'}
+# 참가격 area names -> 시·도 (first word found wins; "(구)" names still map)
+AREA_WORDS = [('서울', '서울'), ('부산', '부산'), ('대구', '대구'), ('인천', '인천'), ('대전', '대전'), ('울산', '울산'),
+              ('세종', '세종'), ('경기', '경기'), ('강원', '강원'), ('충청북', '충북'), ('충북', '충북'), ('충청남', '충남'),
+              ('충남', '충남'), ('전북', '전북'), ('전라북', '전북'), ('경상북', '경북'), ('경북', '경북'), ('경상남', '경남'),
+              ('경남', '경남'), ('제주', '제주'), ('전라남', '전남'), ('전남', '전남'), ('광주', '광주')]
+SPACES = re.compile(r'\s+')
+
+
+def api_get(base, params, key, tries=5):
+    """GET a data.go.kr API with retries (its gateway drops connections now and then); the key is never logged."""
+    q = urllib.parse.urlencode({**params, 'serviceKey': key, 'ServiceKey': key})
+    last = None
+    for i in range(tries):
+        try:
+            return urllib.request.urlopen(base + '?' + q, timeout=120).read().decode('utf-8', 'replace')
+        except Exception as e:  # noqa: BLE001 - retried, then raised without the URL (it holds the key)
+            last = f'{type(e).__name__}: {str(e)[:120]}'.replace(key, '***')
+            time.sleep(5 * (i + 1))
+    raise RuntimeError(f'{base.split("/")[-2]}: gave up after {tries} tries ({last})')
+
+
+def kamis_api_rows(key, today=None):
+    """Retail rows of the last 12 finished months from the KAMIS monthly API, normalised like the file rows."""
+    today = today or dt.date.today()
+    end = month_minus(today, 1).replace('-', '')
+    start = month_minus(today, 12).replace('-', '')
+    rows, page = [], 1
+    while True:
+        d = json.loads(api_get('https://apis.data.go.kr/B552845/perYearMonth/price', {
+            'pageNo': page, 'numOfRows': 1000, 'returnType': 'JSON', 'cond[exmn_ym::GTE]': start,
+            'cond[exmn_ym::LTE]': end, 'cond[se_cd::EQ]': '01',
+            'selectable': 'exmn_ym,item_cd,item_nm,vrty_nm,grd_nm,sgg_nm,unit,unit_sz,pmm_avgprc'}, key))
+        head = d['response'].get('header', {})
+        if str(head.get('resultCode', '0')) not in ('0', '00'):
+            raise RuntimeError(f'KAMIS API: {head}')
+        body = d['response']['body']
+        items = (body.get('items') or {}).get('item') or []
+        items = items if isinstance(items, list) else [items]
+        for r in items:
+            region = CITY_REGION.get(r['sgg_nm'])
+            if region is None:
+                continue
+            rows.append({'ym': r['exmn_ym'], 'code': r['item_cd'], 'pair': (r['item_nm'], r['vrty_nm']),
+                         'grade': r['grd_nm'], 'price': r['pmm_avgprc'], 'weight': r['unit_sz'], 'unit': r['unit'],
+                         'region': region})
+        if page * 1000 >= int(body['totalCount']):
+            break
+        page += 1
+    if not rows:
+        raise RuntimeError('KAMIS API returned no retail rows')
+    return rows, f'{start[:4]}-{start[4:]}~{end[:4]}-{end[4:]}'
+
+
+def chamga_store_regions(key):
+    """{store name without spaces: 시·도} from the 참가격 store and area-code APIs."""
+    base = 'https://apis.data.go.kr/B551919/ProductPriceInfoService/'
+    areas = re.findall(r'<code>([^<]*)</code>\s*<codeName>([^<]*)</codeName>',
+                       api_get(base + 'getStandardInfoSvc.do', {'classCode': 'AR'}, key))
+    area_region = {}
+    for code, name in areas:
+        hit = next((r for w, r in AREA_WORDS if w in name), None)
+        if hit:
+            area_region[code] = hit
+    stores = re.findall(r'<entpName>([^<]*)</entpName>\s*<entpTypeCode>[^<]*</entpTypeCode>\s*'
+                        r'<entpAreaCode>([^<]*)</entpAreaCode>', api_get(base + 'getStoreInfoSvc.do', {}, key))
+    out = {SPACES.sub('', n): area_region[a] for n, a in stores if a in area_region}
+    if len(out) < 100:
+        raise RuntimeError(f'참가격 store API: only {len(out)} stores with a region')
+    return out
 
 
 def fetch(pk):
@@ -83,40 +165,64 @@ def month_minus(d, months):
 
 
 # ---------- KAMIS ----------
-def kamis_values(rows):
-    """{(item, kind): {'code', 'per100g': [...], 'perPiece': [...], 'grams': [...]}} using the chosen grade."""
+def kamis_file_rows(rows):
+    """The yearly KAMIS file as normalised rows (national only)."""
     head, data = rows[0], rows[1:]
     col = {h: i for i, h in enumerate(head)}
     need = ['가격등록연월', '품목코드', '품목명', '품종명', '평균가격', '등급명', '유통단계별무게', '유통단계별단위']
     missing = [h for h in need if h not in col]
     if missing:
         raise RuntimeError(f'KAMIS columns missing: {missing}')
+    return [{'ym': r[col['가격등록연월']], 'code': r[col['품목코드']], 'pair': (r[col['품목명']], r[col['품종명']]),
+             'grade': r[col['등급명']], 'price': r[col['평균가격']], 'weight': r[col['유통단계별무게']],
+             'unit': r[col['유통단계별단위']], 'region': None} for r in data]
+
+
+def _unit_value(r):
+    """('g', per100g, grams) or ('pc', perPiece, None) for one normalised KAMIS row; None when unusable."""
+    try:
+        price, weight = float(r['price']), float(r['weight'])
+    except (TypeError, ValueError):
+        return None
+    if price <= 0 or weight <= 0:
+        return None
+    if r['unit'] in ('g', 'kg'):
+        grams = weight * (1000 if r['unit'] == 'kg' else 1)
+        return 'g', price / grams * 100, grams
+    if r['unit'] in COUNT_UNITS_KAMIS:
+        return 'pc', price / (weight * COUNT_UNITS_KAMIS[r['unit']]), None
+    return None
+
+
+def kamis_values(rows):
+    """{(item, kind): {'code', 'grade', 'per100g': [...], 'perPiece': [...], 'grams': [...], 'regional': {...}}}.
+    National values: per month the median over regions (one row when there are none); regional: every row of that
+    region. The grade is 상품, else the first in GRADE_FALLBACK."""
     by_pair = {}
-    for r in data:
-        by_pair.setdefault((r[col['품목명']], r[col['품종명']]), []).append(r)
+    for r in rows:
+        by_pair.setdefault(r['pair'], []).append(r)
     out = {}
     for pair, rs in by_pair.items():
-        grades = {r[col['등급명']] for r in rs}
+        grades = {r['grade'] for r in rs}
         grade = next((g for g in GRADE_FALLBACK if g in grades), None)
         if grade is None:
             continue
-        v = {'code': rs[0][col['품목코드']], 'grade': grade, 'per100g': [], 'perPiece': [], 'grams': []}
+        v = {'code': rs[0]['code'], 'grade': grade, 'per100g': [], 'perPiece': [], 'grams': [], 'regional': {}}
+        months = {}
         for r in rs:
-            if r[col['등급명']] != grade:
+            if r['grade'] != grade:
                 continue
-            try:
-                price, weight = float(r[col['평균가격']]), float(r[col['유통단계별무게']])
-            except ValueError:
+            uv = _unit_value(r)
+            if not uv:
                 continue
-            unit = r[col['유통단계별단위']]
-            if price <= 0 or weight <= 0:
-                continue
-            if unit in ('g', 'kg'):
-                grams = weight * (1000 if unit == 'kg' else 1)
-                v['per100g'].append(price / grams * 100)
+            kind, value, grams = uv
+            months.setdefault((r['ym'], kind), []).append(value)
+            if grams:
                 v['grams'].append(grams)
-            elif unit in COUNT_UNITS_KAMIS:
-                v['perPiece'].append(price / (weight * COUNT_UNITS_KAMIS[unit]))
+            if r['region']:
+                v['regional'].setdefault(r['region'], {'g': [], 'pc': []})[kind].append(value)
+        for (_ym, kind), values in months.items():
+            v['per100g' if kind == 'g' else 'perPiece'].append(statistics.median(values))
         if v['per100g'] or v['perPiece']:
             out[pair] = v
     return out
@@ -147,14 +253,15 @@ def capacity(name):
     return grams, pieces
 
 
-def chamga_values(rows):
-    """{product name: {'median': won, 'stores': n, 'grams': g|None, 'pieces': n|None}} from regular-price rows."""
+def chamga_values(rows, store_region=None):
+    """{product name: {'median', 'stores', 'grams', 'pieces', 'regional': {시·도: [prices]}}} from regular-price rows;
+    regions only when `store_region` (store name without spaces -> 시·도) is given."""
     head, data = rows[0], rows[1:]
     col = {h: i for i, h in enumerate(head)}
-    for h in ('상품명', '판매가격', '세일여부', '원플러스원', '조사일'):
+    for h in ('상품명', '판매가격', '세일여부', '원플러스원', '조사일', '판매업소'):
         if h not in col:
             raise RuntimeError(f'참가격 column missing: {h}')
-    prices, days = {}, set()
+    prices, days, regional = {}, set(), {}
     for r in data:
         if r[col['세일여부']].strip() or r[col['원플러스원']].strip():
             continue
@@ -165,14 +272,31 @@ def chamga_values(rows):
         if p > 0:
             prices.setdefault(r[col['상품명']], []).append(p)
             days.add(r[col['조사일']])
+            region = store_region.get(SPACES.sub('', r[col['판매업소']])) if store_region else None
+            if region:
+                regional.setdefault(r[col['상품명']], {}).setdefault(region, []).append(p)
     out = {}
     for name, ps in prices.items():
         grams, pieces = capacity(name)
-        out[name] = {'median': statistics.median(ps), 'stores': len(ps), 'grams': grams, 'pieces': pieces}
+        out[name] = {'median': statistics.median(ps), 'stores': len(ps), 'grams': grams, 'pieces': pieces,
+                     'regional': regional.get(name, {})}
     return out, sorted(days)
 
 
 # ---------- assemble ----------
+def regional_values(reg, min_rows=MIN_REGION_ROWS):
+    """{시·도: {'g': [...], 'pc': [...]}} -> {시·도: {per100g?, perPiece?}} for regions with enough observations."""
+    out = {}
+    for region, d in sorted(reg.items()):
+        v = {}
+        if len(d['g']) >= min_rows:
+            v['per100g'] = won(statistics.median(d['g']))
+        if len(d['pc']) >= min_rows:
+            v['perPiece'] = won(statistics.median(d['pc']))
+        if v:
+            out[region] = v
+    return out
+
 def med(xs):
     return round(statistics.median(xs)) if xs else None
 
@@ -181,11 +305,19 @@ def won(x):
     return int(round(x)) if x else None
 
 
-def build(chamga_rows, chamga_name, kamis_rows, kamis_name, mapping, manual):
+def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, manual, store_region=None, kamis_name='',
+          kamis_fallback=None):
+    """kamis_rows: normalised rows (kamis_file_rows or kamis_api_rows). kamis_fallback: (file rows, period) used for
+    pairs the API doesn't have (it names a few kinds differently, e.g. 단감/부유 vs 단감/단감)."""
     kv = kamis_values(kamis_rows)
-    cv, days = chamga_values(chamga_rows)
-    kd = file_date(kamis_name)
-    kamis_as_of = f'{month_minus(kd, 11)}~{month_minus(kd, 0)}' if kd else 'KAMIS'
+    for v in kv.values():
+        v['asOf'] = kamis_as_of
+    if kamis_fallback:
+        for pair, v in kamis_values(kamis_fallback[0]).items():
+            if pair not in kv:
+                v['asOf'] = kamis_fallback[1]
+                kv[pair] = v
+    cv, days = chamga_values(chamga_rows, store_region)
     chamga_as_of = max(days)[:7] if days else 'unknown'
     items, problems = {}, []
 
@@ -199,12 +331,20 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_name, mapping, manual):
             vals = [kv[p] for p in pairs if p in kv]
             lost = [p for p in pairs if p not in kv]
             if lost:
-                problems.append(f'{iid}: KAMIS pairs without a usable grade {lost}')
+                problems.append(f'{iid}: KAMIS pairs not found / no usable grade {lost}')
             if vals:
                 p100 = [x for v in vals for x in v['per100g']]
                 ppc = [x for v in vals for x in v['perPiece']]
                 grams = [x for v in vals for x in v['grams']]
+                reg = {}
+                for v in vals:
+                    for region, d in v['regional'].items():
+                        slot = reg.setdefault(region, {'g': [], 'pc': []})
+                        slot['g'] += d['g']
+                        slot['pc'] += d['pc']
                 candidates['kamis'] = {
+                    'asOf': max(v['asOf'] for v in vals),
+                    'regional': regional_values(reg),
                     'per100g': won(med(p100)), 'perPiece': won(med(ppc)),
                     'packGrams': med(grams) if grams and med(grams) >= 150 else None,
                     'packaged': all(v['code'].startswith('8') for v in vals),
@@ -221,7 +361,18 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_name, mapping, manual):
             if p100 or ppc:
                 grams = [f['grams'] for f in found if f['grams']]
                 pcs = [f['pieces'] for f in found if f['pieces'] and not f['grams']]
+                reg = {}
+                for f in found:
+                    for region, ps in f['regional'].items():
+                        slot = reg.setdefault(region, {'g': [], 'pc': []})
+                        if len(ps) < 2:  # one store is not a regional price
+                            continue
+                        if f['grams']:
+                            slot['g'].append(statistics.median(ps) / f['grams'] * 100)
+                        elif f['pieces']:
+                            slot['pc'].append(statistics.median(ps) / f['pieces'])
                 candidates['chamga'] = {
+                    'regional': regional_values(reg, min_rows=1),
                     'per100g': won(med(p100)), 'perPiece': won(med(ppc)),
                     # a pack priced per 100 g (meat counters) is not what people buy; the app then uses its own unit
                     'packGrams': med(grams) if grams and med(grams) >= 150 else None, 'packPieces': med(pcs),
@@ -236,7 +387,9 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_name, mapping, manual):
             continue
         c = candidates[pick]
         entry = {k: c[k] for k in ('per100g', 'perPiece', 'packGrams', 'packPieces') if c.get(k)}
-        entry.update(src=pick, asOf=kamis_as_of if pick == 'kamis' else chamga_as_of, detail=c['detail'])
+        entry.update(src=pick, asOf=c['asOf'] if pick == 'kamis' else chamga_as_of, detail=c['detail'])
+        if c.get('regional'):
+            entry['regional'] = c['regional']
         items[iid] = entry
 
     for row in manual:
@@ -263,8 +416,9 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_name, mapping, manual):
         'built': dt.date.today().isoformat(),
         'sources': {
             'kamis': {'name': 'KAMIS(aT) 월별 농축수산물 소매가격', 'file': kamis_name,
-                      'url': f'https://www.data.go.kr/data/{KAMIS_PK}/fileData.do'},
-            'chamga': {'name': '한국소비자원 참가격 생필품 가격', 'file': chamga_name,
+                      'url': 'https://www.data.go.kr/data/15156060/openapi.do' if kamis_name == 'API'
+                      else f'https://www.data.go.kr/data/{KAMIS_PK}/fileData.do'},
+            'chamga': {'name': '한국소비자원 참가격 생필품 가격', 'file': chamga_name, 'regional': bool(store_region),
                        'url': f'https://www.data.go.kr/data/{CHAMGA_PK}/fileData.do'},
             'manual': {'name': '직접 조사 (판매처와 조사일은 재료마다 표시)'},
         },
@@ -287,13 +441,42 @@ def main():
         chamga_raw, chamga_name = open(a.chamga, 'rb').read(), os.path.basename(a.chamga)
     else:
         chamga_raw, chamga_name = fetch(CHAMGA_PK)
-    if a.kamis:
-        kamis_raw, kamis_name = open(a.kamis, 'rb').read(), os.path.basename(a.kamis)
-    else:
-        kamis_raw, kamis_name = fetch(KAMIS_PK)
+    key = os.environ.get('DATA_GO_KR_KEY', '').strip()
+    kamis_rows = store_region = None
+    kamis_name = kamis_as_of = ''
+    if key and not a.kamis:
+        try:
+            kamis_rows, kamis_as_of = kamis_api_rows(key)
+            kamis_name = 'API'
+            print(f'KAMIS API: {len(kamis_rows)} retail rows {kamis_as_of}')
+        except Exception as e:  # noqa: BLE001 - regional data is optional; the file still gives 전국
+            print(f'warning: KAMIS API failed, using the yearly file (전국 only): {e}', file=sys.stderr)
+    fallback = None
+    if kamis_rows is not None:
+        try:  # the file covers kinds the API names differently
+            raw, fname = fetch(KAMIS_PK)
+            fd = file_date(fname)
+            fallback = (kamis_file_rows(read_csv(raw)), f'{month_minus(fd, 11)}~{month_minus(fd, 0)}' if fd else 'KAMIS')
+        except Exception as e:  # noqa: BLE001 - only a fallback
+            print(f'warning: KAMIS file fallback unavailable: {e}', file=sys.stderr)
+    if kamis_rows is None:
+        if a.kamis:
+            kamis_raw, kamis_name = open(a.kamis, 'rb').read(), os.path.basename(a.kamis)
+        else:
+            kamis_raw, kamis_name = fetch(KAMIS_PK)
+        kamis_rows = kamis_file_rows(read_csv(kamis_raw))
+        kd = file_date(kamis_name)
+        kamis_as_of = f'{month_minus(kd, 11)}~{month_minus(kd, 0)}' if kd else 'KAMIS'
+    if key:
+        try:
+            store_region = chamga_store_regions(key)
+            print(f'참가격 stores with a region: {len(store_region)}')
+        except Exception as e:  # noqa: BLE001 - as above
+            print(f'warning: 참가격 store API failed, no 참가격 regions: {e}', file=sys.stderr)
     mapping = read_rows(os.path.join(HERE, 'mapping.csv'))
     manual = [r for p in sorted(glob.glob(os.path.join(HERE, 'manual*.csv'))) for r in read_rows(p)]
-    result, problems = build(read_csv(chamga_raw), chamga_name, read_csv(kamis_raw), kamis_name, mapping, manual)
+    result, problems = build(read_csv(chamga_raw), chamga_name, kamis_rows, kamis_as_of, mapping, manual,
+                             store_region, kamis_name, fallback)
     for p in problems:
         print('warning:', p, file=sys.stderr)
     n = len(result['items'])
@@ -305,7 +488,8 @@ def main():
     by = {}
     for e in result['items'].values():
         by[e['src']] = by.get(e['src'], 0) + 1
-    print(f'{n} ingredients priced {by} -> {a.out}')
+    regional = sum(1 for e in result['items'].values() if e.get('regional'))
+    print(f'{n} ingredients priced {by}, {regional} with regional prices -> {a.out}')
 
 
 if __name__ == '__main__':

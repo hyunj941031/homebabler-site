@@ -52,11 +52,11 @@ oyster-mushroom,느타리버섯,kamis,느타리버섯/느타리버섯,
 baby-oyster-mushrooms,애느타리버섯,kamis,느타리버섯/애느타리버섯,
 enoki-mushroom,팽이버섯,kamis,팽이버섯/팽이버섯,
 king-oyster-mushroom,새송이버섯,kamis,새송이버섯/새송이버섯,
-apple,사과,kamis,사과/쓰가루(아오리);사과/홍로;사과/후지,per 10 pieces; seasonal kinds
+apple,사과,kamis,사과/쓰가루(아오리);사과/홍로;사과/후지;사과/시나노골드,per 10 pieces; seasonal kinds
 korean-pear,배,kamis,배/신고;배/원황,per 10 pieces
 peach,복숭아,kamis,복숭아/백도,only 백도 surveyed; per 10 pieces
 white-peach,백도,kamis,복숭아/백도,per 10 pieces
-sweet-persimmon,단감,kamis,단감/단감,per 10 pieces
+sweet-persimmon,단감,kamis,단감/단감;단감/부유,per 10 pieces
 banana,바나나,kamis,바나나/수입,
 kiwi,키위,kamis,참다래/국산;참다래/그린 뉴질랜드,alias 참다래=키위; per 10 pieces
 pineapple,파인애플,kamis,파인애플/수입,per piece
@@ -95,7 +95,7 @@ fresh-squid,오징어(생),kamis,물오징어/연근해(신선 냉장),물오징
 short-neck-clams,바지락,kamis,바지락/바지락,바지락/냉장 has no usable grade
 japanese-spanish-mackerel,삼치,kamis,삼치/냉동;삼치/냉장,per fish
 shrimp,새우,kamis,새우/흰다리(수입),per 10 shrimp
-abalone,전복,kamis,전복/전복,per 5; 전복/냉장 has no usable grade
+abalone,전복,kamis,전복/전복;전복/냉장,per 5; 전복/냉장 has no usable grade
 yellow-croaker,조기/굴비,kamis,조기/참조기(냉동);조기/참조기(신선 냉장);조기/굴비,per fish; 부세 excluded
 pacific-saury,꽁치,kamis,꽁치/냉동(수입),per 5 fish
 blue-crab,꽃게,kamis,꽃게/수꽃게(냉동);꽃게/수꽃게(냉장);꽃게/암꽃게(냉동);꽃게/암꽃게(냉장),male and female
@@ -214,3 +214,8 @@ red-leaf-lettuce,적상추,chamga,적상추(100g),
 salted-pollack-roe,명란젓,chamga,정성식품 백명란젓(300g),
 salad-dressing-bottled,샐러드 드레싱,chamga,청정원 발사믹 드레싱(325g);청정원 오리엔탈 드레싱(325g),
 ssamjang,쌈장,chamga,청정원 순창 양념듬뿍 쌈장(500g);해찬들 사계절 쌈장(500g);해표 순창궁 양념쌈장(500g),
+eggplant,가지,kamis,가지/가지,API only (monthly retail)
+garlic-chives,부추,kamis,부추/부추,API only
+gold-kiwi,골드키위,kamis,키위/골드,API only
+cockles,꼬막,kamis,꼬막/국산(새꼬막),API only
+brown-rice,현미,kamis,현미/찰현미,API only; 찰현미

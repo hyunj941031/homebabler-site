@@ -1,5 +1,5 @@
 # Monthly 가격 맵 (fridge-app F120, specs/food-cost.md AC3): rebuilds prices/prices.json from 참가격 + KAMIS
-# (data.go.kr, no key) + hand-researched rows, and commits it so GitHub Pages serves the new file.
+# (data.go.kr) + hand-researched rows; with the DATA_GO_KR_KEY secret it adds 시·도 prices (F121), and commits it so GitHub Pages serves the new file.
 # Runs on the 13th (참가격 publishes around the 11th) and on demand. A failed download fails the run and the
 # published file stays as it was.
 name: Monthly price map
@@ -20,6 +20,9 @@ jobs:
           python-version: '3.12'
       - name: Build the price map
         run: python prices/build_prices.py
+        env:
+          # data.go.kr key (repo secret): KAMIS monthly API + 참가격 store regions; without it the build is 전국 only
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - name: Commit when prices changed
         run: |
           git config user.name 'github-actions[bot]'
