@@ -1,0 +1,4050 @@
+{
+ "version": 1,
+ "built": "2026-12-02",
+ "sources": {
+  "kamis": {
+   "name": "KAMIS(aT) 월별 농축수산물 소매가격",
+   "file": "한국농수산식품유통공사_월별 농축수산물 소매가격 정보_20260601",
+   "url": "https://www.data.go.kr/data/15087482/fileData.do"
+  },
+  "chamga": {
+   "name": "한국소비자원 참가격 생필품 가격",
+   "file": "한국소비자원_생필품 가격 정보_20261023",
+   "url": "https://www.data.go.kr/data/15083256/fileData.do"
+  },
+  "manual": {
+   "name": "직접 조사 (판매처와 조사일은 재료마다 표시)"
+  }
+ },
+ "items": {
+  "abalone": {
+   "perPiece": 2391,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중품 · 12개월 중앙값"
+  },
+  "acorn-jelly-muk": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5071322",
+   "detail": "풀무원 생순도토리묵 300g x2 기획세트",
+   "per100g": 583,
+   "packGrams": 600
+  },
+  "adzuki-beans": {
+   "per100g": 2774,
+   "packGrams": 500,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "agar": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001387425",
+   "detail": "네이처앤헬스 한천가루 100g",
+   "per100g": 10980,
+   "packGrams": 100
+  },
+  "aged-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000463981",
+   "detail": "종가 묵은지 900g, 정상가",
+   "per100g": 1544,
+   "packGrams": 900
+  },
+  "allulose": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001584701",
+   "detail": "백설 알룰로스 700g 정가 (할인가 9,480 상시할인 가능성)",
+   "per100g": 1957,
+   "packGrams": 700
+  },
+  "almonds-shelled": {
+   "per100g": 1891,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중품 · 12개월 중앙값"
+  },
+  "amaranth-greens": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/71183",
+   "detail": "국산 150g 정가(할인가 2,450); 제철 봄~여름, 판매종료 표시; 상품정보표엔 100g 표기 불일치",
+   "per100g": 2333,
+   "packGrams": 150
+  },
+  "anchovy-fish-sauce": {
+   "per100g": 602,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "angelica-leaves-danggwi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5048527",
+   "detail": "국산 당귀잎 35g 1봉; 단일가; 100g당 약 9,400원 고가(소포장, 대용량은 훨씬 저렴)",
+   "per100g": 9400,
+   "packGrams": 35
+  },
+  "apple": {
+   "perPiece": 2765,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "3개 품종 · 상품 · 12개월 중앙값"
+  },
+  "apple-mango": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000215746",
+   "detail": "브라질산 2입 800g 정가(할인 19,900); 제주산은 700g 39,900~",
+   "per100g": 2738,
+   "packGrams": 800
+  },
+  "apricot": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/75040-1084922",
+   "detail": "국산 GAP 500g 정가(할인가 9,000); 여름 제철, 현재 판매종료",
+   "per100g": 2000,
+   "packGrams": 500
+  },
+  "arugula": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001069",
+   "detail": "국산 30g, 할인 없음",
+   "per100g": 6633,
+   "packGrams": 30
+  },
+  "asparagus": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/3383-4992",
+   "detail": "국내산 200g 정가(할인 4,700); 판매종료 표시",
+   "per100g": 2950,
+   "packGrams": 200
+  },
+  "avocado": {
+   "perPiece": 2174,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "baby-napa-cabbage": {
+   "perPiece": 3179,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "baby-oyster-mushrooms": {
+   "per100g": 620,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "baby-potatoes": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄",
+   "url": "https://www.foodspring.co.kr/goods/detail/975957",
+   "detail": "국산(평창) 알감자 1kg 정가(판매가 2,500)",
+   "per100g": 320,
+   "packGrams": 1000
+  },
+  "bacon": {
+   "per100g": 2876,
+   "packGrams": 200,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "baekdadagi-cucumber-light-green": {
+   "perPiece": 1113,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "bagged-salad-greens": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000443684",
+   "detail": "유러피안 샐러드믹스 110g 정가(할인가 4,390); 국산 채소믹스 500g 4,990원 상품은 페이지 내",
+   "per100g": 4900,
+   "packGrams": 110
+  },
+  "baking-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001468157",
+   "detail": "배대감 베이킹파우더 200g",
+   "per100g": 2495,
+   "packGrams": 200
+  },
+  "baking-soda": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001332632",
+   "detail": "성진 식용 베이킹소다 용기형 900g",
+   "per100g": 887,
+   "packGrams": 900
+  },
+  "balsamic-vinegar": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002182491",
+   "detail": "폰티 발사믹 비네거 500mL 정가 (할인가 5,200)",
+   "per100g": 1160,
+   "packGrams": 500
+  },
+  "bamboo-shoots": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG닷컴(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000016093406",
+   "detail": "국산 삶은 죽순 1kg 진공포장 스니펫 최적가",
+   "per100g": 1751,
+   "packGrams": 1000
+  },
+  "banana": {
+   "per100g": 324,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "barbecue-sauce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5042989",
+   "detail": "퀴네 바베큐 소스 250mL 정가 (할인가 3,420)",
+   "per100g": 1520,
+   "packGrams": 250
+  },
+  "basil": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001065",
+   "detail": "국산 10g 정가(할인가 2,590); herb, high per-g normal",
+   "per100g": 29900,
+   "packGrams": 10
+  },
+  "bay-leaves": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000975355",
+   "detail": "내츄럴스파이스 월계수잎 15g; 이상치 표시: 100g당 약 19,867원 (소용량 포장이라 단가 높음)",
+   "per100g": 19867,
+   "packGrams": 15
+  },
+  "beech-mushrooms": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5049634",
+   "detail": "친환경 국산 갈색/흰색 택1 150g, 할인 없음",
+   "per100g": 1327,
+   "packGrams": 150
+  },
+  "beef-grilling-cuts": {
+   "per100g": 17495,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "beef-jerky": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000094277",
+   "detail": "궁 오리지널 육포 100g, 정상가",
+   "per100g": 12990,
+   "packGrams": 100
+  },
+  "beef-liver-variety-meats": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "쿠팡",
+   "url": "https://www.coupang.com/np/categories/194805",
+   "detail": "국내산 냉장 한우 소간 (배터짐) 검색결과 스니펫: 판매가 9,190(정가표기 15,000), 100g당 1",
+   "per100g": 1838,
+   "packGrams": 500
+  },
+  "beef-roast": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001421553",
+   "detail": "Kim's butcher 호주산 곡물 홍두깨 덩어리 400g 냉장(수입), 로스트 전용품 없어 덩어리 홍두깨",
+   "per100g": 4475,
+   "packGrams": 400
+  },
+  "beef-steak": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001401390",
+   "detail": "KF365 호주산 부채살 스테이크 300g 냉장(수입육이 일반적), 판매가(정가표기 16,500)",
+   "per100g": 4633,
+   "packGrams": 300
+  },
+  "beef-stew-soup-cubes": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5103615",
+   "detail": "KF365 1+ 한우 양지 국거리 300g 냉장, 국내산 한우; 판매가(정가표기 26,900)",
+   "per100g": 7173,
+   "packGrams": 300
+  },
+  "beer": {
+   "per100g": 550,
+   "perPiece": 1880,
+   "packGrams": 500,
+   "packPieces": 6,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 6개 · 매장 중앙값"
+  },
+  "beet": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5060907",
+   "detail": "국산 1입 350g",
+   "per100g": 940,
+   "packGrams": 350
+  },
+  "bell-pepper": {
+   "per100g": 955,
+   "packGrams": 200,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "bellflower-root": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5045386",
+   "detail": "국산 깐 도라지 100g; 단일가",
+   "per100g": 5490,
+   "packGrams": 100
+  },
+  "black-bean-sauce-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=0000006610093",
+   "detail": "오뚜기 짜장 분말 100g (SSG 최적가)",
+   "per100g": 3280,
+   "packGrams": 100
+  },
+  "black-peppercorns": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000374986",
+   "detail": "드로게리아 통흑후추 45g",
+   "per100g": 12000,
+   "packGrams": 45
+  },
+  "black-rice": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5063378",
+   "detail": "유기농 찰흑미 800g (일반 흑미보다 비쌀 수 있음)",
+   "per100g": 1124,
+   "packGrams": 800
+  },
+  "black-soybeans": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5055662",
+   "detail": "국산 서리태 500g 정가 (할인가 6,690); 검은콩 대표로 서리태 사용",
+   "per100g": 1598,
+   "packGrams": 500
+  },
+  "blue-crab": {
+   "per100g": 1905,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "4개 품종 · 중품 · 12개월 중앙값"
+  },
+  "blue-crab-raw": {
+   "per100g": 1672,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 중품 · 12개월 중앙값"
+  },
+  "blueberry": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000885199",
+   "detail": "칠레산 125g 옵션 정가로 추정(판매가 7,990원~); 겨울철 국산 없음",
+   "per100g": 7192,
+   "packGrams": 125
+  },
+  "boiled-bracken": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/95134",
+   "detail": "국산 데침 고사리 총400g 중 고형량 200g; 정가 (할인가 6,650 제외)",
+   "per100g": 3650,
+   "packGrams": 200
+  },
+  "boiled-quail-eggs-peeled": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000227296",
+   "detail": "CJ 깐메추리알 450g, 정상가",
+   "per100g": 1818,
+   "packGrams": 450
+  },
+  "bok-choy": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5063699",
+   "detail": "국산 300g 1봉, page price",
+   "per100g": 1330,
+   "packGrams": 300
+  },
+  "bomdong-flat-winter-cabbage": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5061358",
+   "detail": "국산 400g 1봉",
+   "per100g": 898,
+   "packGrams": 400
+  },
+  "bonito-flakes": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5009758",
+   "detail": "마루사야 하나가쓰오 60g(수입), 정상가; 건조품이라 100g당 약 14,600원",
+   "per100g": 14633,
+   "packGrams": 60
+  },
+  "bouillon-cubes": {
+   "per100g": 3983,
+   "packGrams": 275,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "bread-crumbs-dried": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000819463",
+   "detail": "해표 빵가루 500g",
+   "per100g": 640,
+   "packGrams": 500
+  },
+  "bread-flour": {
+   "per100g": 200,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 1개 · 매장 중앙값"
+  },
+  "bread-sliced-bread": {
+   "per100g": 1013,
+   "packGrams": 375,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "breaded-fish-frozen": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000930043",
+   "detail": "KF365 에어프라이어용 생선까스 460g(소스 포함), 판매가(정가표기 13,500)",
+   "per100g": 2283,
+   "packGrams": 460
+  },
+  "broccoli": {
+   "perPiece": 2503,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "brown-button-mushrooms-cremini": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5058733",
+   "detail": "친환경 브라운 양송이 국산 150g; 일반 브라운 단품 미확인",
+   "per100g": 2660,
+   "packGrams": 150
+  },
+  "brown-rice": {
+   "per100g": 498,
+   "packGrams": 2500,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "brown-sugar": {
+   "per100g": 310,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "brussels-sprouts": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5000319",
+   "detail": "호주산 생 200g (국산 생물 미확인)",
+   "per100g": 3745,
+   "packGrams": 200
+  },
+  "burdock-root": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5030769",
+   "detail": "우엉 400g 국산; 스니펫",
+   "per100g": 872,
+   "packGrams": 400
+  },
+  "butter": {
+   "per100g": 2573,
+   "packGrams": 450,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "button-mushroom": {
+   "per100g": 2660,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 1개 · 매장 중앙값"
+  },
+  "cabbage": {
+   "perPiece": 3740,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "cake-flour": {
+   "per100g": 228,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "canned-corn": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000606463",
+   "detail": "동원 저스트 No Sugar 스위트콘 340g, 정상가",
+   "per100g": 671,
+   "packGrams": 340
+  },
+  "canned-fruit": {
+   "per100g": 712,
+   "packGrams": 836,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "canned-luncheon-meat-opened": {
+   "per100g": 2100,
+   "packGrams": 200,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 1개 · 매장 중앙값"
+  },
+  "canned-tomatoes": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001027155",
+   "detail": "무띠 홀 필드 토마토 400g 캔, 정상가",
+   "per100g": 920,
+   "packGrams": 400
+  },
+  "canned-tuna-opened": {
+   "per100g": 1953,
+   "perPiece": 2570,
+   "packGrams": 150,
+   "packPieces": 4,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "canned-whelk": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5062099",
+   "detail": "동원 자연산 골뱅이 400g 캔, 정상가",
+   "per100g": 3370,
+   "packGrams": 400
+  },
+  "canned-whelk-opened": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5062099",
+   "detail": "개봉 전 상품 가격과 동일: 동원 자연산 골뱅이 400g 캔",
+   "per100g": 3370,
+   "packGrams": 400
+  },
+  "carrot": {
+   "per100g": 351,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "cauliflower": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5113033",
+   "detail": "국산 200g 1팩, page price; high per-g vs whole head",
+   "per100g": 3045,
+   "packGrams": 200
+  },
+  "celery": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5059641",
+   "detail": "국산 통 셀러리 1봉 500g",
+   "per100g": 798,
+   "packGrams": 500
+  },
+  "chamnamul-short-fruit-honewort": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5048526",
+   "detail": "국산 1봉 150g, page price (no discount shown)",
+   "per100g": 2127,
+   "packGrams": 150
+  },
+  "cheddar-block": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000179292",
+   "detail": "와이크 영국 마일드 체다 블록 200g(수입), 판매가; 할인가 8,900",
+   "per100g": 5450,
+   "packGrams": 200
+  },
+  "cheonggukjang": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001472419",
+   "detail": "풀무원 생청국장 190g",
+   "per100g": 1674,
+   "packGrams": 190
+  },
+  "cheongju-rice-wine": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001478633",
+   "detail": "아지플러스 요리용청주 1L",
+   "per100g": 628,
+   "packGrams": 1000
+  },
+  "cheongpomuk-mung-bean-jelly": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000179975",
+   "detail": "풀무원 고식이섬유 청포묵 300g, 정상가",
+   "per100g": 783,
+   "packGrams": 300
+  },
+  "cheongyang-chili": {
+   "per100g": 1350,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "cherry": {
+   "per100g": 2274,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "cherry-tomato": {
+   "per100g": 1083,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "chestnut-sweet-potato-dry-type": {
+   "per100g": 512,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "chestnuts-in-shell": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5049917",
+   "detail": "칼집낸 공주 처음밤(특대) 400g, 국내산; 판매가(정가표기 12,900)",
+   "per100g": 2725,
+   "packGrams": 400
+  },
+  "chestnuts-peeled": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000330438",
+   "detail": "휴게소 공주 깐밤 250g 생밤, 국산; 판매가(정가표기 15,900)",
+   "per100g": 5560,
+   "packGrams": 250
+  },
+  "chicken-breast": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002050581",
+   "detail": "하림 닭가슴살 1kg 냉장, 국내산, 정상가",
+   "per100g": 1120,
+   "packGrams": 1000
+  },
+  "chicken-drumsticks": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5090271",
+   "detail": "자연실록 무항생제 닭다리(북채) 500g 냉장, 국내산, 정상가",
+   "per100g": 1880,
+   "packGrams": 500
+  },
+  "chicken-nuggets-patties": {
+   "per100g": 2254,
+   "packGrams": 465,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "chicken-wings": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5059677",
+   "detail": "KF365 1등급 닭 아랫날개(윙) 1kg 냉장, 국내산, 정상가",
+   "per100g": 1690,
+   "packGrams": 1000
+  },
+  "chickpeas": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5051034",
+   "detail": "컬리 병아리콩 500g",
+   "per100g": 698,
+   "packGrams": 500
+  },
+  "chicory-greens": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001075",
+   "detail": "친환경 국산 치커리 100g, page price",
+   "per100g": 2990,
+   "packGrams": 100
+  },
+  "chili-oil": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄(foodspring)",
+   "url": "https://www.foodspring.co.kr/goods/detail/975369",
+   "detail": "오뚜기 옛날 고추맛기름 210mL x2 정상가",
+   "per100g": 1976,
+   "packGrams": 420
+  },
+  "chives": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000079436",
+   "detail": "원에이커팜 친환경 GAP 차이브 10g; price from search snippet, product pa",
+   "per100g": 34900,
+   "packGrams": 10
+  },
+  "chocolate-hazelnut-spread": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5061973",
+   "detail": "누텔라 초코 스프레드 370g",
+   "per100g": 2311,
+   "packGrams": 370
+  },
+  "chocolate-syrup": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001174282",
+   "detail": "허쉬 초코시럽 623g",
+   "per100g": 1120,
+   "packGrams": 623
+  },
+  "chonggak-ponytail-radish": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/57576",
+   "detail": "국산 알타리무 1단 실중량 약 2.5kg 정가 (page also says 3.5kg; weight unce",
+   "per100g": 476,
+   "packGrams": 2500
+  },
+  "chwicheong-cucumber-dark-green": {
+   "perPiece": 1461,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "chwinamul-aster-greens": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5031114",
+   "detail": "국산 생 취나물 150g, page price",
+   "per100g": 2327,
+   "packGrams": 150
+  },
+  "cilantro": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001068",
+   "detail": "국산 고수 30g; 단일가",
+   "per100g": 6967,
+   "packGrams": 30
+  },
+  "cinnamon-sticks": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000914359",
+   "detail": "칸나멜라 실론 시나몬스틱 10g (검색결과 스니펫 가격); 이상치 표시: 100g당 약 39,800원 (소용",
+   "per100g": 39800,
+   "packGrams": 10
+  },
+  "cloves": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000914356",
+   "detail": "칸나멜라 정향(클로브) 20g; 이상치 표시: 100g당 약 19,900원 (소용량 포장이라 단가 높음)",
+   "per100g": 19900,
+   "packGrams": 20
+  },
+  "cockles": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5068355",
+   "detail": "이호 새꼬막 1kg 생물(껍데기 포함), 국산, 정상가",
+   "per100g": 1090,
+   "packGrams": 1000
+  },
+  "cocoa-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5097232",
+   "detail": "허쉬 무가당 코코아파우더 226g",
+   "per100g": 4823,
+   "packGrams": 226
+  },
+  "coconut-milk-canned": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000552292",
+   "detail": "타이 헤리티지 코코넛밀크 400ml 캔, 정상가",
+   "per100g": 872,
+   "packGrams": 400
+  },
+  "coffee-ground": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5050634",
+   "detail": "스타벅스 하우스 블렌드 분쇄원두 200g",
+   "per100g": 8245,
+   "packGrams": 200
+  },
+  "coffee-whole-beans": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000165899",
+   "detail": "헤베커피 클래식 블렌드 원두 1kg",
+   "per100g": 4500,
+   "packGrams": 1000
+  },
+  "cooked-chicken-breast-product": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000866923",
+   "detail": "하림 수비드 닭가슴살 100g 1팩, 국내산, 정상가(6팩 16,500)",
+   "per100g": 3500,
+   "packGrams": 100
+  },
+  "cooked-octopus": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002117717",
+   "detail": "대흥 국내산 데친 문어 250g 냉장, 정상가",
+   "per100g": 6360,
+   "packGrams": 250
+  },
+  "cooked-rice": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003490",
+   "detail": "햇반 백미밥 210g x6 (즉석밥 기준; 집에서 지은 밥은 쌀값 기준이 더 적합)",
+   "per100g": 762,
+   "packGrams": 1260
+  },
+  "cookies-packaged": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000339535",
+   "detail": "롯데 칙촉 오리지널 실속팩 336g",
+   "per100g": 1994,
+   "packGrams": 336
+  },
+  "cooking-oil": {
+   "per100g": 1041,
+   "packGrams": 900,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 10개 · 매장 중앙값"
+  },
+  "cooking-wine-mirin": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000357061",
+   "detail": "청정원 우리쌀 요리주 맛술 410mL 정가 (할인가 2,260)",
+   "per100g": 580,
+   "packGrams": 410
+  },
+  "corn-on-the-cob": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002327285",
+   "detail": "강원도 찰옥수수 5입 정가(할인 3,990), 스니펫; 국내 생옥수수는 대부분 찰옥수수",
+   "perPiece": 1198,
+   "packPieces": 5
+  },
+  "corn-syrup-oligosaccharide-syrup": {
+   "per100g": 436,
+   "packGrams": 1200,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "cornstarch": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000035440633",
+   "detail": "배대감 옥수수맛전분 350g (옥수수전분 99%) SSG 최적가",
+   "per100g": 823,
+   "packGrams": 350
+  },
+  "crackers": {
+   "per100g": 1246,
+   "packGrams": 294,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "cream-cheese": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5030782",
+   "detail": "끼리 크림치즈 블럭 200g(수입), 정상가",
+   "per100g": 4200,
+   "packGrams": 200
+  },
+  "cream-filled-cake": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000175874",
+   "detail": "롯데 몽쉘 생크림케이크 오리지널 408g (홀케이크 베이커리 제품은 훨씬 비쌈)",
+   "per100g": 1373,
+   "packGrams": 408
+  },
+  "crown-daisy": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5060914",
+   "detail": "쑥갓 200g; 스니펫",
+   "per100g": 2245,
+   "packGrams": 200
+  },
+  "cubed-radish-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5156466",
+   "detail": "종가 깍두기 750g, 정상가",
+   "per100g": 1599,
+   "packGrams": 750
+  },
+  "cucumber": {
+   "perPiece": 1359,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "3개 품종 · 상품 · 12개월 중앙값"
+  },
+  "cucumber-chili-mild": {
+   "per100g": 1169,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "cumin": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5013720",
+   "detail": "카르멘시타 커민 42g",
+   "per100g": 12690,
+   "packGrams": 42
+  },
+  "curry-roux-powder": {
+   "per100g": 2980,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "cut-avocado": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003388",
+   "detail": "냉동 손질 아보카도 페루산 500g 정가(할인 7,990~); 냉장 컷 제품 없음",
+   "per100g": 2180,
+   "packGrams": 500
+  },
+  "cut-cabbage": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5000096",
+   "detail": "친환경 조각 양배추 400g; 스니펫",
+   "per100g": 948,
+   "packGrams": 400
+  },
+  "cut-carrot": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5042158",
+   "detail": "바름팜 친환경 국산 껍질 벗긴 당근 200g",
+   "per100g": 1995,
+   "packGrams": 200
+  },
+  "cut-kabocha": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/14941",
+   "detail": "손질 단호박 200g, 뉴질랜드산; 정가 (할인가 2,200 제외)",
+   "per100g": 1950,
+   "packGrams": 200
+  },
+  "cut-melon": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/73618",
+   "detail": "조각 멜론 도시락 대 330g 정가(할인가 10,900); 페이지 판매종료 표시; 컬리 조각 멜론 260g ",
+   "per100g": 4394,
+   "packGrams": 330
+  },
+  "cut-onion": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5141776",
+   "detail": "[저스트그린] 양파채 180g 국산, 소스 동봉; 스니펫",
+   "per100g": 1939,
+   "packGrams": 180
+  },
+  "cut-up-chicken": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5059671",
+   "detail": "KF365 1등급 닭볶음탕용 1kg 냉장, 국내산, 정상가",
+   "per100g": 950,
+   "packGrams": 1000
+  },
+  "dallae-wild-chive": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/100766",
+   "detail": "국산 달래 100g; 정가 (시즌특가 3,090 제외)",
+   "per100g": 5200,
+   "packGrams": 100
+  },
+  "deodeok-bonnet-bellflower-root": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/2438",
+   "detail": "강원 산골더덕 국산 500g(흙더덕 추정); 정가 (할인가 14,400 제외)",
+   "per100g": 3600,
+   "packGrams": 500
+  },
+  "doenjang": {
+   "per100g": 1098,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "doubanjiang-chili-bean-paste": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5000503",
+   "detail": "이금기 중화 두반장 226g 정가",
+   "per100g": 2115,
+   "packGrams": 226
+  },
+  "doughnuts": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5051279",
+   "detail": "크리스피크림 오리지널 글레이즈드 47g x3",
+   "per100g": 3830,
+   "packGrams": 141
+  },
+  "dried-anchovies": {
+   "per100g": 2853,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중멸 · 12개월 중앙값"
+  },
+  "dried-bracken": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000401912",
+   "detail": "건나물 국산 건고사리 80g, 판매가(정가표기 15,900); 국산 건고사리는 고가; 건조중량 기준 100g",
+   "per100g": 19238,
+   "packGrams": 80
+  },
+  "dried-fruit": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5004602",
+   "detail": "넛츠앤베리스 건크랜베리 150g, 미국산, 정상가",
+   "per100g": 2660,
+   "packGrams": 150
+  },
+  "dried-gardenia-fruit": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "11번가",
+   "url": "https://www.11st.co.kr/products/3438671705",
+   "detail": "국산 말린 치자열매 1kg (오픈마켓, 대형마트 소포장 가격 미확인)",
+   "per100g": 2990,
+   "packGrams": 1000
+  },
+  "dried-kelp": {
+   "per100g": 3195,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "dried-noodles": {
+   "per100g": 442,
+   "packGrams": 900,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "dried-oregano": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5013685",
+   "detail": "ISFI 오레가노홀 12g; 이상치 표시: 100g당 약 32,000원 (소용량 포장이라 단가 높음)",
+   "per100g": 32000,
+   "packGrams": 12
+  },
+  "dried-persimmon-gotgam": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5131215",
+   "detail": "GAP 상주 곶감 250g(50g x5); 정가 (할인가 12,900 제외)",
+   "per100g": 6360,
+   "packGrams": 250
+  },
+  "dried-pollack": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5083118",
+   "detail": "건어물상회 황태채 300g, 정상가",
+   "per100g": 5633,
+   "packGrams": 300
+  },
+  "dried-radish-greens-siraegi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5132896",
+   "detail": "양구 펀치볼 건시래기 330g, 국산, 정상가",
+   "per100g": 3606,
+   "packGrams": 330
+  },
+  "dried-red-chili-peppers": {
+   "per100g": 2874,
+   "packGrams": 600,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "dried-sea-mustard": {
+   "per100g": 3039,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "dried-shiitake": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5083849",
+   "detail": "건 표고버섯 슬라이스 100g, 국내산, 정상가",
+   "per100g": 7490,
+   "packGrams": 100
+  },
+  "dried-shrimp": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5051718",
+   "detail": "바다원 두절새우 100g, 국산, 정상가",
+   "per100g": 12990,
+   "packGrams": 100
+  },
+  "dried-squid": {
+   "perPiece": 7919,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중품 · 12개월 중앙값"
+  },
+  "dried-wood-ear-mushroom": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5083850",
+   "detail": "건 목이버섯 30g, 국산, 정상가; 건조품이라 100g당 약 15,000원",
+   "per100g": 14967,
+   "packGrams": 30
+  },
+  "dry-pasta": {
+   "per100g": 687,
+   "packGrams": 500,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "dry-yeast": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001468180",
+   "detail": "배대감 이스트 90g",
+   "per100g": 3778,
+   "packGrams": 90
+  },
+  "duck-meat-raw": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5061472",
+   "detail": "주원산오리 오리 슬라이스 500g 냉장, 국내산, 정상가",
+   "per100g": 2820,
+   "packGrams": 500
+  },
+  "dureup-aralia-shoots": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/16624",
+   "detail": "무농약 참두릅 국산 150g; 정가; 봄 제철상품, 현재 판매종료 표시",
+   "per100g": 6867,
+   "packGrams": 150
+  },
+  "edible-flowers": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄",
+   "url": "https://www.foodspring.co.kr/goods/detail/756013",
+   "detail": "1팩 약 30송이 국산, 무게 미표기; 정가(판매가 3,000)",
+   "perPiece": 3900,
+   "packPieces": 1
+  },
+  "eel-raw": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5066667",
+   "detail": "삼삼물산 자연산 손질 바다장어(붕장어) 500g 냉동, 국산, 정상가; 민물장어는 더 비쌈(손질 240g 약",
+   "per100g": 3980,
+   "packGrams": 500
+  },
+  "eggplant": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5054661",
+   "detail": "KF365 국산 가지 2입; 정가 (할인가 3,790 제외)",
+   "perPiece": 1995,
+   "packPieces": 2
+  },
+  "eggs": {
+   "perPiece": 741,
+   "packPieces": 15,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 10개 · 매장 중앙값"
+  },
+  "enoki-mushroom": {
+   "per100g": 373,
+   "packGrams": 150,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "eolgari-young-napa-cabbage": {
+   "per100g": 336,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "firm-tofu": {
+   "per100g": 969,
+   "packGrams": 340,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "fish-cake-eomuk": {
+   "per100g": 1084,
+   "packGrams": 318,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "flounder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5052844",
+   "detail": "양포어장 동해 손질 가자미 300g 냉동, 정상가",
+   "per100g": 2800,
+   "packGrams": 300
+  },
+  "flounder-sashimi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001096018",
+   "detail": "은하수산 숙성 광어회 200g 냉장, 국산, 정상가",
+   "per100g": 12450,
+   "packGrams": 200
+  },
+  "flour-tortillas": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000390297",
+   "detail": "라카나스타 밀 또띠아 8인치 8장 320g",
+   "per100g": 1244,
+   "packGrams": 320
+  },
+  "flying-fish-roe": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003282",
+   "detail": "아라찬 프리미엄 날치알 180g 냉동, 정상가",
+   "per100g": 5833,
+   "packGrams": 180
+  },
+  "fresh-ginseng-susam": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5045387",
+   "detail": "국산 4~5년근 1팩; 정가 미표기(판매가)",
+   "per100g": 9950,
+   "packGrams": 200
+  },
+  "fresh-kalguksu-noodles": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000444444",
+   "detail": "면사랑 생칼국수 500g",
+   "per100g": 700,
+   "packGrams": 500
+  },
+  "fresh-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5156482",
+   "detail": "종가 배추속 겉절이 500g, 정상가",
+   "per100g": 2530,
+   "packGrams": 500
+  },
+  "fresh-mozzarella": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001221416",
+   "detail": "보꼬네 프레시 모짜렐라 보코치니 100g, 정상가",
+   "per100g": 5680,
+   "packGrams": 100
+  },
+  "fresh-naengmyeon-noodles": {
+   "perPiece": 2916,
+   "packPieces": 3,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "fresh-salmon": {
+   "per100g": 6133,
+   "packGrams": 425,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "fresh-shiitake": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5031392",
+   "detail": "국산 생표고 100g 1봉 (4~6개), page price",
+   "per100g": 2990,
+   "packGrams": 100
+  },
+  "fresh-squid": {
+   "perPiece": 7923,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 中 · 12개월 중앙값"
+  },
+  "fried-tofu-pouch": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5034377",
+   "detail": "와코 사각 조미유부 12개입 (검색 시 품절 표시)",
+   "perPiece": 567,
+   "packPieces": 12
+  },
+  "frozen-breaded-pork-cutlet-raw": {
+   "per100g": 2440,
+   "packGrams": 450,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "frozen-dumplings-store-bought": {
+   "per100g": 1112,
+   "packGrams": 950,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "frozen-french-fries": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5114892",
+   "detail": "하인즈 오레아이다 크리스피 프라이 907g 냉동, 정상가",
+   "per100g": 1100,
+   "packGrams": 907
+  },
+  "frozen-fried-rice": {
+   "per100g": 1553,
+   "packGrams": 440,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "frozen-fruit": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000338204",
+   "detail": "냉동 칠레산 블루베리 1kg, 판매가(정가표기 13,900)",
+   "per100g": 1190,
+   "packGrams": 1000
+  },
+  "frozen-mixed-vegetables": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5125772",
+   "detail": "뚝딱! 볶음밥용 채소 500g 냉동, 국산, 정상가",
+   "per100g": 1398,
+   "packGrams": 500
+  },
+  "frozen-octopus-commercial": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000927148",
+   "detail": "포트럭 국산 데친 돌문어 700~850g(1미) 냉동, 하한 700g 기준, 정상가",
+   "per100g": 6986,
+   "packGrams": 700
+  },
+  "frozen-pizza": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5145428",
+   "detail": "고메 클래식 콤비네이션 피자 405g, 정상가",
+   "per100g": 1689,
+   "packGrams": 405
+  },
+  "frozen-pollock": {
+   "perPiece": 2725,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 中 · 12개월 중앙값"
+  },
+  "frozen-shrimp": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5059082",
+   "detail": "우주 손질 생새우살 200g 냉동(31/50), 정상가",
+   "per100g": 3450,
+   "packGrams": 200
+  },
+  "frozen-squid-commercial": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5159860",
+   "detail": "KF365 간편한 손질오징어 600g 냉동, 원양산; 판매가(정가표기 17,900)",
+   "per100g": 2650,
+   "packGrams": 600
+  },
+  "frozen-waffles-pancakes": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000971518",
+   "detail": "파스키에 팬케이크 35g x8 냉동, 정상가",
+   "per100g": 2993,
+   "packGrams": 280
+  },
+  "fruit-juice-opened": {
+   "per100g": 319,
+   "packGrams": 1500,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "garaetteok-rice-cake-bar": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001386505",
+   "detail": "고래주방 우리쌀 한입 가래떡 500g",
+   "per100g": 980,
+   "packGrams": 500
+  },
+  "garlic-chives": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5036663",
+   "detail": "KF365 국산 200g, 할인 없음",
+   "per100g": 1645,
+   "packGrams": 200
+  },
+  "gasi-cucumber-spiny": {
+   "perPiece": 1434,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "gelatin": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002423042",
+   "detail": "루프 판젤라틴 20g; 이상치 표시: 100g당 약 19,950원 (소용량 포장이라 단가 높음)",
+   "per100g": 19950,
+   "packGrams": 20
+  },
+  "ginger": {
+   "per100g": 1346,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "ginkgo-nuts": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/39510",
+   "detail": "국산 냉동 깐은행 200g, 정가(할인가 7,900)",
+   "per100g": 4950,
+   "packGrams": 200
+  },
+  "glutinous-rice": {
+   "per100g": 526,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "gochujang": {
+   "per100g": 2266,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "gold-kiwi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://www.oasis.co.kr/product/detail/2899-3638",
+   "detail": "제스프리 썬골드 뉴질랜드산 8~10과 약 1.1kg; 정가 (할인가 10,700 제외)",
+   "per100g": 1355,
+   "packGrams": 1100
+  },
+  "gondre-korean-thistle-greens": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5071157",
+   "detail": "바로먹는 자숙(삶은) 곤드레 500g 중 고형량 약 200g; 생 곤드레 단품 미판매",
+   "per100g": 3095,
+   "packGrams": 200
+  },
+  "grape": {
+   "per100g": 1094,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "3개 품종 · L과/M과 · 12개월 중앙값"
+  },
+  "grape-tomato": {
+   "per100g": 890,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "grapefruit": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5073822",
+   "detail": "미국산 3입 700g 정가(할인 7,990)",
+   "per100g": 1284,
+   "packGrams": 700
+  },
+  "greek-yogurt": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5097217",
+   "detail": "매일 바이오 그릭요거트 무가당 플레인 400g, 정상가",
+   "per100g": 1245,
+   "packGrams": 400
+  },
+  "green-beans": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000133890",
+   "detail": "국산 그린빈스 50g 소포장; 100g당 약 8,980원으로 고가 (큰 포장 국산 생물 미확인)",
+   "per100g": 8980,
+   "packGrams": 50
+  },
+  "green-chili-bell-pepper": {
+   "per100g": 1690,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "green-grapes": {
+   "per100g": 769,
+   "packGrams": 2000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · M과 · 12개월 중앙값"
+  },
+  "green-onion-daepa": {
+   "per100g": 307,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "green-onion-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001449979",
+   "detail": "종가 파김치 300g, 정상가",
+   "per100g": 3993,
+   "packGrams": 300
+  },
+  "green-peas": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG닷컴(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000005551240",
+   "detail": "국산 완두콩 500g 망 스니펫 최적가; 품절(제철 6월)",
+   "per100g": 996,
+   "packGrams": 500
+  },
+  "green-tea-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000017130206",
+   "detail": "한국제다 가루녹차 100g (차엽 100%) SSG 최적가",
+   "per100g": 7980,
+   "packGrams": 100
+  },
+  "grilled-eel-cooked": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000261141",
+   "detail": "만선 두툼한 양념장어구이 340g 냉동, 정상가",
+   "per100g": 6735,
+   "packGrams": 340
+  },
+  "ground-beef": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000463031",
+   "detail": "KF365 1+ 한우 다짐육 300g 냉장, 국내산 한우; 판매가(정가표기 18,300)",
+   "per100g": 5490,
+   "packGrams": 300
+  },
+  "ground-black-pepper": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5059149",
+   "detail": "오뚜기 순후추 50g",
+   "per100g": 10760,
+   "packGrams": 50
+  },
+  "ground-cinnamon": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5066721",
+   "detail": "허브&스파이스마켓 계피가루 42g 정가",
+   "per100g": 7857,
+   "packGrams": 42
+  },
+  "ground-pork": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5069066",
+   "detail": "KF365 한돈 다짐육(뒷다리) 600g 냉장, 국내산; 컬리 판매가(정가표기 9,490)",
+   "per100g": 1298,
+   "packGrams": 600
+  },
+  "hairtail": {
+   "perPiece": 7271,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "3개 품종 · 中/大 · 12개월 중앙값"
+  },
+  "half-dried-fish": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5034983",
+   "detail": "손질 코다리 500g 냉동, 러시아산 명태, 정상가",
+   "per100g": 1380,
+   "packGrams": 500
+  },
+  "ham": {
+   "per100g": 2327,
+   "packGrams": 150,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "hard-boiled-eggs": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000050988",
+   "detail": "KF365 갈색 구운란 20구, 정상가(삶은 계란 단품 대신 구운란)",
+   "perPiece": 590,
+   "packPieces": 20
+  },
+  "hijiki": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003446",
+   "detail": "영심 염장 톳 180g 냉장, 정상가",
+   "per100g": 1500,
+   "packGrams": 180
+  },
+  "honey": {
+   "per100g": 3489,
+   "packGrams": 750,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "hot-sauce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000034375870",
+   "detail": "타바스코 오리지널 150ml 판매가 (세일가 9,976)",
+   "per100g": 8653,
+   "packGrams": 150
+  },
+  "ice-cream": {
+   "per100g": 875,
+   "packGrams": 150,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 7개 · 매장 중앙값"
+  },
+  "iceberg-lettuce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5031100",
+   "detail": "양상추 1입 200g 이상 국산 정가(할인 2,990)",
+   "per100g": 1995,
+   "packGrams": 200
+  },
+  "imitation-crab-surimi": {
+   "per100g": 962,
+   "packGrams": 258,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "instant-coffee": {
+   "perPiece": 211,
+   "packPieces": 175,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 10개 · 매장 중앙값"
+  },
+  "instant-cooked-rice-aseptic-pack": {
+   "per100g": 905,
+   "perPiece": 1666,
+   "packGrams": 210,
+   "packPieces": 4,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 6개 · 매장 중앙값"
+  },
+  "instant-ramyeon": {
+   "perPiece": 810,
+   "packPieces": 5,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 10개 · 매장 중앙값"
+  },
+  "jalape-o": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5026242",
+   "detail": "국내산 할라피뇨 300g; search snippet price (another snapshot 3,690)",
+   "per100g": 1663,
+   "packGrams": 300
+  },
+  "jam-jelly": {
+   "per100g": 1719,
+   "packGrams": 440,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "japanese-spanish-mackerel": {
+   "perPiece": 7865,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 中/大 · 12개월 중앙값"
+  },
+  "jujube-dried": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5008882",
+   "detail": "경산 건대추 특초 200g; 정가 (할인가 6,990 제외); 건대추",
+   "per100g": 4495,
+   "packGrams": 200
+  },
+  "kabocha-squash": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/28428",
+   "detail": "국내산 단호박 1통 700g 이상; 정가 (할인가 4,600 제외)",
+   "per100g": 713,
+   "packGrams": 700
+  },
+  "kale": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5000647",
+   "detail": "유기농 케일(즙용) 국산 300g, page price",
+   "per100g": 997,
+   "packGrams": 300
+  },
+  "ketchup": {
+   "per100g": 756,
+   "packGrams": 500,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "kidney-beans": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5051422",
+   "detail": "컬리 검정강낭콩 500g 정가 (할인가 3,240)",
+   "per100g": 698,
+   "packGrams": 500
+  },
+  "king-oyster-mushroom": {
+   "per100g": 581,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "kiwi": {
+   "perPiece": 1028,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "kohlrabi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/4168",
+   "detail": "무농약 콜라비 1개 (500g 이상) 정가; page shows 판매종료",
+   "perPiece": 3600,
+   "packPieces": 1
+  },
+  "kongbiji-soy-pulp": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5011035",
+   "detail": "풀무원 국산콩 콩비지 300g",
+   "per100g": 933,
+   "packGrams": 300
+  },
+  "konjac-block": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "다나와",
+   "url": "https://plan.danawa.com/info/?nPlanSeq=9423",
+   "detail": "한성기업 판곤약 250g x10 묶음, 다나와 쇼핑기획전 가격; 단품가 미확인",
+   "per100g": 328,
+   "packGrams": 2500
+  },
+  "konjac-noodles": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5156824",
+   "detail": "곤미방 실곤약 180g x4, 정상가",
+   "per100g": 818,
+   "packGrams": 720
+  },
+  "korean-melon": {
+   "perPiece": 2208,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "korean-pear": {
+   "perPiece": 3567,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "korean-radish": {
+   "perPiece": 2245,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "4개 품종 · 상품 · 12개월 중앙값"
+  },
+  "korean-yam-ma": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/98400",
+   "detail": "안동 장마 알뜰형 2kg 옵션 판매가; 페이지 정가 18,500원은 옵션 불명",
+   "per100g": 800,
+   "packGrams": 2000
+  },
+  "lactose-free-milk": {
+   "per100g": 429,
+   "packGrams": 930,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 1개 · 매장 중앙값"
+  },
+  "lamb-chops": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001421230",
+   "detail": "램테이블 호주산 프렌치랙 300g(수입), 판매가(정가표기 31,900); 고가 부위",
+   "per100g": 9300,
+   "packGrams": 300
+  },
+  "large-dried-anchovy": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5105624",
+   "detail": "건어물상회 통영 국물용멸치 300g, 정상가",
+   "per100g": 3300,
+   "packGrams": 300
+  },
+  "laver-gim": {
+   "perPiece": 565,
+   "packPieces": 14,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "lemon": {
+   "perPiece": 1019,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "lettuce": {
+   "per100g": 1070,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "lime": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000025024",
+   "detail": "멕시코산 라임 3입 약 210g; 정가 (할인가 5,990 제외); 국산 거의 없음",
+   "perPiece": 2330,
+   "packPieces": 3
+  },
+  "liquid-coffee-creamer": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/9588491177",
+   "detail": "네슬레 커피메이트 액상(헤이즐넛 제로슈거) 946ml, 제3자 판매 수입품, 검색 스니펫 가격; 의심",
+   "per100g": 1047,
+   "packGrams": 946
+  },
+  "liquid-pasteurized-eggs": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5029638",
+   "detail": "오랩 요리란(전란 액란) 500g, 정상가",
+   "per100g": 1160,
+   "packGrams": 500
+  },
+  "lobster-live": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/128417",
+   "detail": "캐나다산 활랍스터 500g 1미, 정가표기(할인가 40,000); 시세 변동 큼, 의심",
+   "per100g": 11960,
+   "packGrams": 500
+  },
+  "lobster-tail-meat-cooked": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000830625",
+   "detail": "Sea To Table 캐나다산 랍스터 테일 110g 냉동(껍질 포함, 조리 전), 정상가; 살만 파는 조리",
+   "per100g": 15364,
+   "packGrams": 110
+  },
+  "long-arm-octopus": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5159866",
+   "detail": "이호 낙지 250g(2미) 생물, 정상가",
+   "per100g": 6760,
+   "packGrams": 250
+  },
+  "lotus-root": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5070383",
+   "detail": "흙연근 600g 국산 정가(할인 4,990); 스니펫",
+   "per100g": 1165,
+   "packGrams": 600
+  },
+  "low-fat-milk": {
+   "per100g": 340,
+   "packGrams": 950,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "mackerel": {
+   "perPiece": 3273,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 中 · 12개월 중앙값"
+  },
+  "maesaengi-seaweed-fulvescens": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5047667",
+   "detail": "삼삼물산 녹차로 씻어낸 매생이 120g 냉장, 정상가",
+   "per100g": 2658,
+   "packGrams": 120
+  },
+  "makgeolli": {
+   "per100g": 240,
+   "packGrams": 750,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "mallow-greens-auk": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003108",
+   "detail": "친환경 아욱 200g 국산; 스니펫",
+   "per100g": 1995,
+   "packGrams": 200
+  },
+  "mandarin-gyul": {
+   "perPiece": 708,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · M과 · 12개월 중앙값"
+  },
+  "mango": {
+   "perPiece": 5192,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "margarine": {
+   "per100g": 1215,
+   "packGrams": 200,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "marinated-bulgogi-raw": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5081090",
+   "detail": "KF365 양념 소불고기 500g 냉장; 판매가(정가표기 14,500), 원산지 수입 가능성",
+   "per100g": 2580,
+   "packGrams": 500
+  },
+  "mayonnaise": {
+   "per100g": 1326,
+   "packGrams": 500,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "medium-wheat-noodles": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄(foodspring)",
+   "url": "https://www.foodspring.co.kr/goods/detail/9490",
+   "detail": "오뚜기 옛날국수 중면 900g 정가",
+   "per100g": 378,
+   "packGrams": 900
+  },
+  "melon": {
+   "perPiece": 13310,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "milk": {
+   "per100g": 332,
+   "packGrams": 900,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 6개 · 매장 중앙값"
+  },
+  "minced-garlic": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/98708",
+   "detail": "무첨가 국산 다진마늘 냉장 500g; 정가 (할인가 9,480 제외)",
+   "per100g": 2600,
+   "packGrams": 500
+  },
+  "minced-ginger": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/83617",
+   "detail": "국산 안동 다진생강 냉장 150g; 정가 (할인가 4,600 제외)",
+   "per100g": 4600,
+   "packGrams": 150
+  },
+  "mini-kabocha-bochan": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003440",
+   "detail": "친환경 미니 밤호박(보짱) 1입(180g 이상) 정가, 할인가 4,990",
+   "perPiece": 5990,
+   "packPieces": 1
+  },
+  "mini-king-oyster-mushrooms": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5138677",
+   "detail": "국산 300g, 할인 없음",
+   "per100g": 830,
+   "packGrams": 300
+  },
+  "mint-fresh": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001067",
+   "detail": "국산 애플민트 10g, 할인 없음; herb, high per-g normal",
+   "per100g": 20900,
+   "packGrams": 10
+  },
+  "misutgaru-roasted-grain-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001376974",
+   "detail": "칠갑농산 십곡 미숫가루 1kg",
+   "per100g": 820,
+   "packGrams": 1000
+  },
+  "mixed-grains": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000133918",
+   "detail": "블랙푸드 혼합 6곡 1kg",
+   "per100g": 699,
+   "packGrams": 1000
+  },
+  "mixed-nuts-packaged": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001238",
+   "detail": "넛쏘굿 믹스넛 300g 봉지, 정상가",
+   "per100g": 6300,
+   "packGrams": 300
+  },
+  "mixed-sprouts-microgreens": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5049264",
+   "detail": "새싹 모둠 100g (원산지 별도표기)",
+   "per100g": 2490,
+   "packGrams": 100
+  },
+  "moist-sweet-potato-pumpkin-type": {
+   "per100g": 699,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 1개 · 매장 중앙값"
+  },
+  "monkfish": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5049876",
+   "detail": "양포어장 손질 아귀 1kg(1미) 생물, 국산, 정상가",
+   "per100g": 1480,
+   "packGrams": 1000
+  },
+  "muffins-cakes-commercial": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000471052",
+   "detail": "삼립 허니 카스테라 155g x4",
+   "per100g": 2242,
+   "packGrams": 620
+  },
+  "mugwort": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG닷컴(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000010757436",
+   "detail": "국산 쑥 150g 스니펫 최적가; 품절(봄 제철)",
+   "per100g": 3320,
+   "packGrams": 150
+  },
+  "mugwort-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG",
+   "url": "https://m.ssg.com/item/itemView.ssg?itemId=1000784139538",
+   "detail": "국산 쑥가루 500g (SSG 오픈마켓 최적가, 브랜드 불명)",
+   "per100g": 2325,
+   "packGrams": 500
+  },
+  "mulberry-leaf-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "11번가",
+   "url": "https://www.11st.co.kr/products/5298501772",
+   "detail": "국산 뽕잎 분말 220g (오픈마켓, 할인가 8,660)",
+   "per100g": 4409,
+   "packGrams": 220
+  },
+  "mung-bean-sprouts": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003784",
+   "detail": "국산 무농약 숙주나물 300g; 검색 스니펫",
+   "per100g": 897,
+   "packGrams": 300
+  },
+  "mussels": {
+   "per100g": 425,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "mustard": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5045339",
+   "detail": "하인즈 옐로우 머스타드 396g",
+   "per100g": 1510,
+   "packGrams": 396
+  },
+  "mustard-paste-tube": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5037312",
+   "detail": "오뚜기 연겨자 100g",
+   "per100g": 3780,
+   "packGrams": 100
+  },
+  "mustard-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄(foodspring)",
+   "url": "https://www.foodspring.co.kr/goods/detail/509011",
+   "detail": "오뚜기 겨자분 300g 정가",
+   "per100g": 1347,
+   "packGrams": 300
+  },
+  "napa-cabbage-kimchi": {
+   "per100g": 1064,
+   "packGrams": 2600,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "napa-cabbage-whole": {
+   "perPiece": 4841,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "4개 품종 · 상품 · 12개월 중앙값"
+  },
+  "nectarine": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5053304",
+   "detail": "천도복숭아 450g (3~4입) 정가 from search snippet; summer fruit, out ",
+   "per100g": 1978,
+   "packGrams": 450
+  },
+  "nogak-old-yellow-cucumber": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5081024",
+   "detail": "노각오이 1개; 정상가 (스니펫, 할인가 3,990); 계절상품, 현재 상품페이지 비활성",
+   "perPiece": 4690,
+   "packPieces": 1
+  },
+  "nurungji-scorched-rice": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5034573",
+   "detail": "오뚜기 옛날 구수한 누룽지 240g 정가 (할인가 3,510)",
+   "per100g": 1625,
+   "packGrams": 240
+  },
+  "nuts": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000973922",
+   "detail": "KF365 하루견과 20g x14봉, 판매가(정가표기 17,900)",
+   "per100g": 5036,
+   "packGrams": 280
+  },
+  "oatmeal": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5051036",
+   "detail": "컬리 오트밀 250g",
+   "per100g": 1196,
+   "packGrams": 250
+  },
+  "octopus-raw": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000144489",
+   "detail": "만선 자연산 돌문어 450g 생물, 국산, 정상가",
+   "per100g": 6422,
+   "packGrams": 450
+  },
+  "olive-oil": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000397189",
+   "detail": "보르게스 엑스트라버진 올리브유 500mL",
+   "per100g": 2996,
+   "packGrams": 500
+  },
+  "olives-jarred": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5041970",
+   "detail": "로레토 블랙 올리브 슬라이스 330g 병, 정상가",
+   "per100g": 1358,
+   "packGrams": 330
+  },
+  "omija-dried-schisandra-berries": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/9335385310",
+   "detail": "건오미자 500g, 원산지 '상세페이지 참조'로 미확인, 검색 스니펫 가격",
+   "per100g": 2100,
+   "packGrams": 500
+  },
+  "onion": {
+   "per100g": 214,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "orange": {
+   "perPiece": 1697,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "orange-bell-pepper": {
+   "per100g": 955,
+   "packGrams": 200,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "oyster-mushroom": {
+   "per100g": 944,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "oyster-sauce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5000499",
+   "detail": "이금기 프리미엄 굴소스 510g 정상가 (할인가 9,580)",
+   "per100g": 1957,
+   "packGrams": 510
+  },
+  "oysters": {
+   "per100g": 2070,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "pacific-saury": {
+   "perPiece": 1359,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중품 · 12개월 중앙값"
+  },
+  "pancake-frying-mix": {
+   "per100g": 414,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "pancake-maple-syrup": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5159710",
+   "detail": "메이플조 유기농 메이플시럽 330g(250ml); 퓨어 메이플 기준이라 팬케이크시럽(혼합)보다 비쌈",
+   "per100g": 3327,
+   "packGrams": 330
+  },
+  "pancake-mix": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000340586",
+   "detail": "백설 핫케익믹스 1kg 정가 (할인가 4,480)",
+   "per100g": 469,
+   "packGrams": 1000
+  },
+  "papaya": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5036815",
+   "detail": "Dole 파파야 1개 약 450g, 필리핀산 (imported)",
+   "per100g": 1331,
+   "packGrams": 450
+  },
+  "parmesan-grated": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000633682",
+   "detail": "크래프트 파마산 치즈 가루 227g(수입), 정상가",
+   "per100g": 4837,
+   "packGrams": 227
+  },
+  "parsley": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5002882",
+   "detail": "국산 생 파슬리 15g 1팩, page price; herb, high per-g normal",
+   "per100g": 21267,
+   "packGrams": 15
+  },
+  "peach": {
+   "perPiece": 2244,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "peanut-butter": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000274878",
+   "detail": "스키피 땅콩버터 크리미 462g 정상가 (할인가 7,480)",
+   "per100g": 2052,
+   "packGrams": 462
+  },
+  "peanuts-shelled": {
+   "per100g": 2275,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품/중품 · 12개월 중앙값"
+  },
+  "peeled-garlic": {
+   "per100g": 1136,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "peeled-onion": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄(foodspring)",
+   "url": "https://www.foodspring.co.kr/goods/detail/627159",
+   "detail": "국산 깐양파 1kg(5~6개); 정가 (할인가 2,520 제외); 식자재몰",
+   "per100g": 360,
+   "packGrams": 1000
+  },
+  "peeled-potato": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "이마트몰(SSG)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000031797176",
+   "detail": "조림용 깐감자 500g 판매가; 검색결과 스니펫 (즉시할인 4,380 제외)",
+   "per100g": 896,
+   "packGrams": 500
+  },
+  "perilla-leaves": {
+   "per100g": 2955,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "perilla-oil": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5100809",
+   "detail": "오뚜기 향긋한 들기름 320mL",
+   "per100g": 4369,
+   "packGrams": 320
+  },
+  "perilla-seed-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000310320",
+   "detail": "한생 국산 통들깨가루 150g",
+   "per100g": 5987,
+   "packGrams": 150
+  },
+  "perilla-seeds-whole": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000638462",
+   "detail": "햇님마을 볶은 통들깨 100g, 국산 들깨, 정상가",
+   "per100g": 6490,
+   "packGrams": 100
+  },
+  "pickles-jarred": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5097615",
+   "detail": "센푸드 슬라이스드 오이피클 500g, 정상가",
+   "per100g": 700,
+   "packGrams": 500
+  },
+  "pine-nuts": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001440768",
+   "detail": "국산 평창 백잣 50g, 판매가(정가표기 14,900); 국산 잣은 고가; 100g당 약 27,800원 이상",
+   "per100g": 27800,
+   "packGrams": 50
+  },
+  "pineapple": {
+   "perPiece": 7085,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "plant-milk-almond-oat": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5104156",
+   "detail": "매일 아몬드브리즈 오리지널 950mL 정가 (할인가 3,900)",
+   "per100g": 514,
+   "packGrams": 950
+  },
+  "plum": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "쿠팡",
+   "url": "https://www.coupang.com/np/categories/194312",
+   "detail": "국산 자두 1kg(소과) 카테고리 스니펫; 비제철(여름), 현재 판매 불확실",
+   "per100g": 1179,
+   "packGrams": 1000
+  },
+  "plum-syrup": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000005623882",
+   "detail": "백설 매실청 1.025kg (SSG 최적가)",
+   "per100g": 779,
+   "packGrams": 1025
+  },
+  "pohangcho-spinach-pohang-winter": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5031425",
+   "detail": "팜송 포항초 시금치 250g 정가 (sale 4,740) from kurly.com/recommendatio",
+   "per100g": 1996,
+   "packGrams": 250
+  },
+  "pollack": {
+   "perPiece": 2725,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 中 · 12개월 중앙값"
+  },
+  "pomegranate": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/3228",
+   "detail": "미국산 1개 400g 이상 정가(할인가 6,500); 판매종료 표시",
+   "perPiece": 8400,
+   "packPieces": 1
+  },
+  "ponytail-radish-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5156443",
+   "detail": "농협풍산김치 총각김치 1kg, 정상가",
+   "per100g": 1430,
+   "packGrams": 1000
+  },
+  "popcorn-kernels": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5050420",
+   "detail": "유기농 팝콘용 옥수수 250g (유기농이라 일반품보다 비쌀 수 있음)",
+   "per100g": 2196,
+   "packGrams": 250
+  },
+  "pork-belly-shoulder": {
+   "per100g": 3408,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "pork-loin-and-tenderloin": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5059791",
+   "detail": "도드람한돈 등심 카레용 500g 냉장, 국내산, 정상가",
+   "per100g": 1998,
+   "packGrams": 500
+  },
+  "pork-ribs": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5059795",
+   "detail": "도드람한돈 갈비 찜용 500g 냉장, 국내산, 정상가",
+   "per100g": 1998,
+   "packGrams": 500
+  },
+  "pork-shoulder-and-leg": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5056509",
+   "detail": "KF365 한돈 앞다리 찌개용 600g 냉장, 국내산; 판매가(정가표기 12,900)",
+   "per100g": 1915,
+   "packGrams": 600
+  },
+  "potato": {
+   "per100g": 428,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "3개 품종 · 상품/중품 · 12개월 중앙값"
+  },
+  "pre-cut-fresh-fruit": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/50724-1054273",
+   "detail": "하루한컵 컵과일 1호 150g 정가(검색결과 스니펫; 페이지 직접 열람 불가)",
+   "per100g": 2800,
+   "packGrams": 150
+  },
+  "prickly-pear-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "11번가",
+   "url": "https://www.11st.co.kr/products/8487811746",
+   "detail": "국산 백년초 줄기 분말 500g (오픈마켓, 브랜드 불명)",
+   "per100g": 2900,
+   "packGrams": 500
+  },
+  "pumpkin-leaves": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5036965",
+   "detail": "호박잎 150g; search snippet price, summer item, page now unavai",
+   "per100g": 2660,
+   "packGrams": 150
+  },
+  "pumpkin-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "G마켓",
+   "url": "https://item.gmarket.co.kr/Item?goodsCode=119564030",
+   "detail": "더연두 국산 단호박가루 300g 기존가 (할인가 8,720)",
+   "per100g": 3300,
+   "packGrams": 300
+  },
+  "purple-sweet-potato": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "SSG닷컴(이마트몰)",
+   "url": "https://www.ssg.com/item/itemView.ssg?itemId=0000008383135",
+   "detail": "국산 자색고구마 1kg 봉 스니펫 최적가; 품절",
+   "per100g": 698,
+   "packGrams": 1000
+  },
+  "quail-eggs-raw": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000766508",
+   "detail": "조인 유정 메추리알(껍질째 생) 56개입, 약 504g, 정상가",
+   "perPiece": 107,
+   "packPieces": 56
+  },
+  "quinoa": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5051035",
+   "detail": "컬리 퀴노아 500g",
+   "per100g": 2780,
+   "packGrams": 500
+  },
+  "radish-red-small": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/57714-1063477",
+   "detail": "국내산 래디시 100g; 정가 (할인가 2,590 제외)",
+   "per100g": 3250,
+   "packGrams": 100
+  },
+  "raisins": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000045458",
+   "detail": "그린너트 점보건포도 500g, 판매가(정가표기 12,000)",
+   "per100g": 1798,
+   "packGrams": 500
+  },
+  "raw-egg-yolks-whites": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5006445",
+   "detail": "오랩 요리란(난백, 흰자 액란) 500ml, 국내산, 정상가; 노른자 단품 없음",
+   "per100g": 1232,
+   "packGrams": 500
+  },
+  "ready-to-eat-cereal": {
+   "per100g": 1382,
+   "packGrams": 600,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "red-bell-pepper": {
+   "per100g": 955,
+   "packGrams": 200,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "red-cabbage": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5000151",
+   "detail": "친환경 적양배추 1/2통 약 300g; 정가 미표기(판매가)",
+   "per100g": 1097,
+   "packGrams": 300
+  },
+  "red-chili-pepper": {
+   "per100g": 2194,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "red-leaf-lettuce": {
+   "per100g": 1012,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "red-onion": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5076486",
+   "detail": "[바름팜] 적양파 800g 국산; 스니펫",
+   "per100g": 624,
+   "packGrams": 800
+  },
+  "red-pepper-powder": {
+   "per100g": 2133,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품 · 12개월 중앙값"
+  },
+  "red-skinned-potato": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://www.oasis.co.kr/product/detail/88634",
+   "detail": "봉화 홍감자 1kg 중(30~50g) option price; page shows 판매종료; premium ",
+   "per100g": 790,
+   "packGrams": 1000
+  },
+  "red-wine": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "데일리샷(CU 픽업)",
+   "url": "https://dailyshot.co/m/item/10584",
+   "detail": "G7 까베르네 소비뇽 750ml 정가 (할인가 9,900)",
+   "per100g": 1413,
+   "packGrams": 750
+  },
+  "rehydrated-wood-ear-mushroom": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/99069",
+   "detail": "불린 제품 판매 없음 - 국산 생목이버섯 200g으로 대체(불린 것과 수분 비슷)",
+   "per100g": 1900,
+   "packGrams": 200
+  },
+  "rice-flour": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001332638",
+   "detail": "성진 국내산 쌀가루 500g",
+   "per100g": 780,
+   "packGrams": 500
+  },
+  "rice-paper": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000170422",
+   "detail": "티아시아 베트남 월남쌈 라이스페이퍼 200g",
+   "per100g": 1640,
+   "packGrams": 200
+  },
+  "rice-raw": {
+   "per100g": 314,
+   "packGrams": 15000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "4개 품종 · 상품 · 12개월 중앙값"
+  },
+  "ricotta": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5035339",
+   "detail": "프란시아 리코타 치즈 250g, 정상가",
+   "per100g": 3340,
+   "packGrams": 250
+  },
+  "roasted-soybean-flour": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5069047",
+   "detail": "성진 인절미 콩가루 500g",
+   "per100g": 960,
+   "packGrams": 500
+  },
+  "romaine-lettuce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/36828-1037472",
+   "detail": "국내산 포기로메인 200g; 정가 (할인가 3,080 제외)",
+   "per100g": 2300,
+   "packGrams": 200
+  },
+  "rosemary-fresh": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001066",
+   "detail": "국산 10g 1팩, 할인 없음; herb, high per-g normal",
+   "per100g": 19900,
+   "packGrams": 10
+  },
+  "salad-dressing-bottled": {
+   "per100g": 1163,
+   "packGrams": 325,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "salami-pepperoni": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5156956",
+   "detail": "존쿡 델리미트 오리지널 페퍼로니 100g x2, 정상가",
+   "per100g": 4990,
+   "packGrams": 200
+  },
+  "salmon-fillet-raw": {
+   "per100g": 6133,
+   "packGrams": 425,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "salmon-sashimi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5138716",
+   "detail": "KF365 노르웨이 생연어회 200g 냉장(수입), 판매가(정가표기 19,900)",
+   "per100g": 8450,
+   "packGrams": 200
+  },
+  "salsa-jarred": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5005633",
+   "detail": "라코스테냐 살사소스 453g",
+   "per100g": 1320,
+   "packGrams": 453
+  },
+  "salt": {
+   "per100g": 237,
+   "packGrams": 5000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "salted-butter": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5049730",
+   "detail": "서울우유 가염버터 240g(80g x3), 정상가; 조회 시 품절 표시",
+   "per100g": 2908,
+   "packGrams": 240
+  },
+  "salted-pollack-roe": {
+   "per100g": 3917,
+   "packGrams": 300,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 1개 · 매장 중앙값"
+  },
+  "salted-sea-mustard": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5003446",
+   "detail": "영심 염장 미역줄기 300g 냉장; 잎 염장미역 단품 대신 줄기 제품, 정상가",
+   "per100g": 933,
+   "packGrams": 300
+  },
+  "salted-shrimp": {
+   "per100g": 1501,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "sand-lance-fish-sauce": {
+   "per100g": 864,
+   "packGrams": 750,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "sausage": {
+   "per100g": 1539,
+   "packGrams": 600,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "scallion-jjokpa": {
+   "per100g": 875,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "scallops-raw": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000440897",
+   "detail": "손질 가리비 관자살 500g 냉동, 정상가; 조회 시 품절 표시",
+   "per100g": 2700,
+   "packGrams": 500
+  },
+  "sea-bream": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001770003",
+   "detail": "포트럭 국산 참돔 스테이크 230g 생물(손질 필렛), 정상가",
+   "per100g": 8217,
+   "packGrams": 230
+  },
+  "seasoned-squid-octopus-jeotgal": {
+   "per100g": 4505,
+   "packGrams": 165,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "sebal-greens-sand-spurry": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/61770",
+   "detail": "유기농 국산 150g 정가(할인가 2,100); 판매종료 표시, 일반(비유기) 없음",
+   "per100g": 2000,
+   "packGrams": 150
+  },
+  "seomcho-spinach-sinan-winter": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/57400-1063436",
+   "detail": "신안 비금도 200g 정가(할인가 4,000); 판매종료 표시",
+   "per100g": 2750,
+   "packGrams": 200
+  },
+  "seoritae-black-soybean": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5055662",
+   "detail": "국산 서리태 500g 정가 (할인가 6,690)",
+   "per100g": 1598,
+   "packGrams": 500
+  },
+  "sesame-oil": {
+   "per100g": 3731,
+   "packGrams": 320,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "sesame-seeds": {
+   "per100g": 2309,
+   "packGrams": 500,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "2개 품종 · 상품/중품 · 12개월 중앙값"
+  },
+  "shishito-peppers-kkwari-gochu": {
+   "per100g": 1634,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "short-neck-clams": {
+   "per100g": 1093,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중품 · 12개월 중앙값"
+  },
+  "shredded-mozzarella": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5137199",
+   "detail": "서울우유 슈레드 모짜렐라 300g, 정상가",
+   "per100g": 2927,
+   "packGrams": 300
+  },
+  "shrimp": {
+   "perPiece": 515,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중품 · 12개월 중앙값"
+  },
+  "sikhye-sweet-rice-drink": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5136987",
+   "detail": "팔도 비락 식혜 1.5L",
+   "per100g": 259,
+   "packGrams": 1500
+  },
+  "silken-tofu": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000759237",
+   "detail": "CJ 행복한콩 국산콩 연두부 140g 정상가 (할인가 1,200)",
+   "per100g": 986,
+   "packGrams": 140
+  },
+  "sliced-cheese": {
+   "per100g": 2696,
+   "perPiece": 689,
+   "packGrams": 270,
+   "packPieces": 14,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "sliced-green-onion": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5041020",
+   "detail": "한끼 채소 손질 대파 국산 100g",
+   "per100g": 2090,
+   "packGrams": 100
+  },
+  "sliced-rice-cake": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5067027",
+   "detail": "칠갑농산 우리쌀 떡국떡 800g",
+   "per100g": 875,
+   "packGrams": 800
+  },
+  "small-black-soybean": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5055666",
+   "detail": "국산 약콩(쥐눈이콩) 500g 정가 (할인가 6,990)",
+   "per100g": 1598,
+   "packGrams": 500
+  },
+  "small-dried-anchovy": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000088313",
+   "detail": "이어수산 볶음용 멸치 300g, 정상가",
+   "per100g": 3330,
+   "packGrams": 300
+  },
+  "smoked-duck": {
+   "per100g": 2996,
+   "packGrams": 500,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "smoked-salmon": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001177210",
+   "detail": "Ozen 훈제연어 슬라이스(오리지널) 180g 냉장, 노르웨이산, 정상가",
+   "per100g": 8833,
+   "packGrams": 180
+  },
+  "snow-king-crab-cooked": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001027082",
+   "detail": "Sea To Table 캐나다산 자숙 대게 섹션 280g 냉동(껍데기 포함), 정상가",
+   "per100g": 9214,
+   "packGrams": 280
+  },
+  "soft-cheese-brie": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5040725",
+   "detail": "카스텔로 덴마크 브리 125g, 판매가(정가표기 6,100)",
+   "per100g": 4744,
+   "packGrams": 125
+  },
+  "soft-drinks": {
+   "per100g": 218,
+   "packGrams": 1650,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "soft-persimmon": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000282449",
+   "detail": "국산 청도 반시 750g (5~6입) 정가 (sale 5,990); 반시 not 대봉",
+   "per100g": 1265,
+   "packGrams": 750
+  },
+  "soft-tofu": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5011034",
+   "detail": "풀무원 특등급 국산콩 순두부 350g 정가 (할인가 1,880)",
+   "per100g": 571,
+   "packGrams": 350
+  },
+  "soft-tofu-2": {
+   "per100g": 862,
+   "packGrams": 340,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "soju": {
+   "per100g": 392,
+   "packGrams": 360,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "sour-cream": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5035960",
+   "detail": "덴마크 사워크림 450g, 정상가",
+   "per100g": 1440,
+   "packGrams": 450
+  },
+  "soy-meat-tvp": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "다나와",
+   "url": "https://prod.danawa.com/info/?pcode=15473756",
+   "detail": "쏘이마루 콩단백(건조 콩고기) 1kg, 다나와 최저가(배송비 3,000 별도)",
+   "per100g": 1171,
+   "packGrams": 1000
+  },
+  "soy-milk": {
+   "perPiece": 832,
+   "packPieces": 16,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "soy-sauce": {
+   "per100g": 1116,
+   "packGrams": 680,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "soybean-sprouts": {
+   "per100g": 532,
+   "packGrams": 390,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "spinach": {
+   "per100g": 990,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "spring-roll-wrappers": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄(foodspring)",
+   "url": "https://www.foodspring.co.kr/goods/detail/694803",
+   "detail": "랜시푸드 냉동 춘권피 400g(50장) 정가 (할인가 3,600)",
+   "per100g": 1285,
+   "packGrams": 400
+  },
+  "sriracha": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5009467",
+   "detail": "후이펑 닭표 스리라차 255g",
+   "per100g": 3129,
+   "packGrams": 255
+  },
+  "ssamjang": {
+   "per100g": 1316,
+   "packGrams": 500,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "ssammu-pickled-radish-wraps": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000307669",
+   "detail": "하선정 쌈무(새콤) 350g, 정상가",
+   "per100g": 809,
+   "packGrams": 350
+  },
+  "stevia-sweetener": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000670880",
+   "detail": "백설 스테비아 400g",
+   "per100g": 1422,
+   "packGrams": 400
+  },
+  "sticky-steamed-rice-cakes": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000891656",
+   "detail": "창억 이북식 인절미 360g (떡 종류별 편차 큼)",
+   "per100g": 3194,
+   "packGrams": 360
+  },
+  "stonecrop-greens-dolnamul": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/91044",
+   "detail": "국내산 돌나물 200g; 정가 (할인가 1,800 제외)",
+   "per100g": 1250,
+   "packGrams": 200
+  },
+  "strawberry": {
+   "per100g": 1363,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "stuffed-cucumber-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5156881",
+   "detail": "둥구나무 오이소박이 약 500g(100g당 2,180원), 정상가",
+   "per100g": 2180,
+   "packGrams": 500
+  },
+  "sugar": {
+   "per100g": 226,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "sundae-blood-sausage": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001540225",
+   "detail": "대림선 24/7 쫄깃 찰순대 500g 냉장, 정상가",
+   "per100g": 896,
+   "packGrams": 500
+  },
+  "super-sweet-corn-chodang": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/109308-1248590",
+   "detail": "프리미엄 해남 초당옥수수 특품 10개 정가 (판매가 22,500); summer crop, page show",
+   "perPiece": 2500,
+   "packPieces": 10
+  },
+  "sweet-chili-sauce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000170424",
+   "detail": "티아시아 스위트 칠리 소스 290g",
+   "per100g": 1200,
+   "packGrams": 290
+  },
+  "sweet-persimmon": {
+   "perPiece": 1465,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "sweet-potato": {
+   "per100g": 512,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "sweet-potato-glass-noodles": {
+   "per100g": 1503,
+   "packGrams": 300,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "sweetened-condensed-milk": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5049729",
+   "detail": "서울우유 국산우유로 만든 연유 500g, 정상가",
+   "per100g": 1136,
+   "packGrams": 500
+  },
+  "swiss-chard": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/4805125238",
+   "detail": "국내산 근대 150g; 검색결과 스니펫 가격 (페이지 직접 확인 불가)",
+   "per100g": 973,
+   "packGrams": 150
+  },
+  "taro": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/79324",
+   "detail": "국산 깐 알토란 500g 정가 (판매가 8,900); page shows 판매종료",
+   "per100g": 2180,
+   "packGrams": 500
+  },
+  "tatsoi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5050694",
+   "detail": "친환경 국산 50g (이유식 재료용 소포장)",
+   "per100g": 3980,
+   "packGrams": 50
+  },
+  "tea-bags": {
+   "perPiece": 87,
+   "packPieces": 90,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "teriyaki-sauce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000609520",
+   "detail": "오뚜기 데리야끼 소스 345g",
+   "per100g": 1588,
+   "packGrams": 345
+  },
+  "thin-chives-yeongyang-buchu": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5036964",
+   "detail": "영양부추 100g 국산 페이지 표시가; 다른 스니펫 3,490~5,290로 변동 큼, 높은 편",
+   "per100g": 6990,
+   "packGrams": 100
+  },
+  "thin-wheat-noodles": {
+   "per100g": 442,
+   "packGrams": 900,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 2개 · 매장 중앙값"
+  },
+  "thyme-dried": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5013640",
+   "detail": "카르멘시타 타임 22g; 이상치 표시: 100g당 약 19,136원 (소용량 포장이라 단가 높음)",
+   "per100g": 19136,
+   "packGrams": 22
+  },
+  "thyme-fresh": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5001070",
+   "detail": "국산 생 타임 10g 1팩, page price; herb, high per-g normal",
+   "per100g": 19900,
+   "packGrams": 10
+  },
+  "tofu": {
+   "per100g": 862,
+   "packGrams": 340,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 4개 · 매장 중앙값"
+  },
+  "tomato": {
+   "per100g": 569,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "tomato-pasta-sauce-jarred": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000620887",
+   "detail": "폰타나 나폴리 뽀모도로 600g 정가 (할인가 5,480 자주 할인)",
+   "per100g": 1330,
+   "packGrams": 600
+  },
+  "tonkatsu-sauce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5052290",
+   "detail": "오뚜기 돈까스소스 470g",
+   "per100g": 826,
+   "packGrams": 470
+  },
+  "tteokbokki-rice-cake": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002051673",
+   "detail": "청정원 순쌀 떡볶이떡 1kg",
+   "per100g": 449,
+   "packGrams": 1000
+  },
+  "tuna-sashimi-block-frozen": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "쿠팡",
+   "url": "https://www.coupang.com/np/categories/194860",
+   "detail": "곰곰 황다랑어 통뱃살 300g 냉동 블록(원양산), 카테고리 목록 가격; 상품페이지 미확인",
+   "per100g": 5330,
+   "packGrams": 300
+  },
+  "tuna-sashimi-thawed": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001455614",
+   "detail": "눈다랑어 속살 슬라이스 120g(냉동 유통, 해동 후 섭취), 정상가",
+   "per100g": 11583,
+   "packGrams": 120
+  },
+  "turban-shell": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001117063",
+   "detail": "포트럭 남해안 자연산 뿔소라 1kg 생물(껍데기 포함), 국산, 정상가",
+   "per100g": 1490,
+   "packGrams": 1000
+  },
+  "turmeric-powder": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5081433",
+   "detail": "허브&스파이스마켓 강황분말 48g 정가",
+   "per100g": 6208,
+   "packGrams": 48
+  },
+  "turnip": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "쿠팡",
+   "url": "https://www.coupang.com/vp/products/9576213029",
+   "detail": "강화 햇순무 5kg 박스(소포장 미발견, 2026 봄 상품); 스니펫, URL 9576213029/96138",
+   "per100g": 560,
+   "packGrams": 5000
+  },
+  "uht-milk": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "롯데마트몰",
+   "url": "https://prod.danawa.com/info/?pcode=2085471",
+   "detail": "서울우유 멸균우유 1L, 다나와 가격비교의 롯데마트몰가(2026-11-05 갱신)",
+   "per100g": 285,
+   "packGrams": 1000
+  },
+  "unsalted-butter": {
+   "per100g": 3880,
+   "packGrams": 250,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "venus-clams": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000176711",
+   "detail": "만선 모시조개 400g 생물(껍데기 포함), 국산, 정상가",
+   "per100g": 2725,
+   "packGrams": 400
+  },
+  "vinegar": {
+   "per100g": 572,
+   "packGrams": 800,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "walnuts-shelled": {
+   "per100g": 2138,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 중품 · 12개월 중앙값"
+  },
+  "wasabi-paste-tube": {
+   "per100g": 8791,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 5개 · 매장 중앙값"
+  },
+  "water-dropwort": {
+   "per100g": 1570,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "water-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000496197",
+   "detail": "종가 시원한동치미 1.2kg, 정상가",
+   "per100g": 1182,
+   "packGrams": 1200
+  },
+  "watermelon-cut": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "오아시스",
+   "url": "https://m.oasis.co.kr/product/detail/73622-1083273",
+   "detail": "조각 수박 도시락 대 430g 정가(할인가 8,300); 판매종료 표시(비수기)",
+   "per100g": 2233,
+   "packGrams": 430
+  },
+  "waxy-corn": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002327285",
+   "detail": "강원도 찰옥수수 5입 정가 (snippet showed 3,990 sale); seasonal, page n",
+   "perPiece": 1198,
+   "packPieces": 5
+  },
+  "webfoot-octopus": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000068742",
+   "detail": "이호 항공직송 손질 주꾸미 300g 생물, 태국산, 정상가",
+   "per100g": 4833,
+   "packGrams": 300
+  },
+  "wheat-flour": {
+   "per100g": 194,
+   "packGrams": 1000,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 6개 · 매장 중앙값"
+  },
+  "whipped-cream-aerosol-can": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5044727",
+   "detail": "MEGGLE 스프레이 휘핑크림 250g(수입), 정상가",
+   "per100g": 2512,
+   "packGrams": 250
+  },
+  "whipping-cream": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5067678",
+   "detail": "서울우유 생크림 500ml, 국산 유크림, 정상가",
+   "per100g": 1436,
+   "packGrams": 500
+  },
+  "whipping-cream-ultra-pasteurized": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄",
+   "url": "https://www.foodspring.co.kr/goods/detail/1080707",
+   "detail": "앵커 휘핑크림 오리지널 1L(뉴질랜드산), 판매가(정가표기 11,000); 멸균 표기 미확인",
+   "per100g": 1000,
+   "packGrams": 1000
+  },
+  "white-beech-mushrooms": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5049634",
+   "detail": "친환경 국산 만가닥버섯 흰색 옵션 150g, page price",
+   "per100g": 1327,
+   "packGrams": 150
+  },
+  "white-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5156449",
+   "detail": "농협풍산김치 맛있는 어린이 백김치 약 300g(100g당 1,467원), 정상가",
+   "per100g": 1467,
+   "packGrams": 300
+  },
+  "white-peach": {
+   "perPiece": 2244,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "white-pepper": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1002137902",
+   "detail": "브레드가든 백후추가루 60g",
+   "per100g": 9983,
+   "packGrams": 60
+  },
+  "white-wine": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "키햐",
+   "url": "https://m.kihya.com/goods/goods_view.php?goodsNo=1000011701",
+   "detail": "G7 샤르도네 750ml 정가 (할인가 9,900)",
+   "per100g": 1467,
+   "packGrams": 750
+  },
+  "whole-chicken": {
+   "per100g": 1522,
+   "packGrams": 1050,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 1개 · 매장 중앙값"
+  },
+  "whole-garlic": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5052391",
+   "detail": "국산 통마늘 1kg 1망 (26년 햇), page price",
+   "per100g": 1490,
+   "packGrams": 1000
+  },
+  "whole-watermelon": {
+   "perPiece": 27850,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "whole-wheat-flour": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000126476",
+   "detail": "백설 통밀밀가루 1kg (다른 스냅샷 3,500 표시)",
+   "per100g": 225,
+   "packGrams": 1000
+  },
+  "wild-minari-dol-minari": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "식봄(foodspring)",
+   "url": "https://www.foodspring.co.kr/goods/detail/718667",
+   "detail": "국내산 돌미나리 1kg 내외; 정가 (할인가 10,340 제외); 식자재몰, 소포장 미확인",
+   "per100g": 1420,
+   "packGrams": 1000
+  },
+  "worcestershire-sauce": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1001463812",
+   "detail": "오뚜기 우스타소스 415g",
+   "per100g": 598,
+   "packGrams": 415
+  },
+  "yellow-bell-pepper": {
+   "per100g": 955,
+   "packGrams": 200,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "yellow-croaker": {
+   "perPiece": 2251,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "3개 품종 · 中 · 12개월 중앙값"
+  },
+  "yellow-peach": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5056014",
+   "detail": "햇사레 GAP 황도 1.2kg (4~6입) 정가 from search snippet (other snapsh",
+   "per100g": 2075,
+   "packGrams": 1200
+  },
+  "yellow-soybean": {
+   "per100g": 1012,
+   "packGrams": 500,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "yeolmu-young-summer-radish": {
+   "per100g": 350,
+   "packGrams": 1000,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "yogurt": {
+   "perPiece": 995,
+   "packPieces": 4,
+   "src": "chamga",
+   "asOf": "2026-10",
+   "detail": "상품 3개 · 매장 중앙값"
+  },
+  "young-radish-kimchi": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/1000463966",
+   "detail": "종가 열무김치 900g, 정상가",
+   "per100g": 1656,
+   "packGrams": 900
+  },
+  "yuja-cheong-citron-syrup": {
+   "src": "manual",
+   "asOf": "2026-12",
+   "where": "마켓컬리",
+   "url": "https://www.kurly.com/goods/5030744",
+   "detail": "겨울향기 유자청 1kg",
+   "per100g": 980,
+   "packGrams": 1000
+  },
+  "zucchini": {
+   "perPiece": 1779,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  },
+  "zucchini-aehobak": {
+   "perPiece": 1663,
+   "src": "kamis",
+   "asOf": "2025-07~2026-06",
+   "detail": "1개 품종 · 상품 · 12개월 중앙값"
+  }
+ }
+}

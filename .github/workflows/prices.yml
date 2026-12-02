@@ -1,0 +1,30 @@
+# Monthly 가격 맵 (fridge-app F120, specs/food-cost.md AC3): rebuilds prices/prices.json from 참가격 + KAMIS
+# (data.go.kr, no key) + hand-researched rows, and commits it so GitHub Pages serves the new file.
+# Runs on the 13th (참가격 publishes around the 11th) and on demand. A failed download fails the run and the
+# published file stays as it was.
+name: Monthly price map
+on:
+  schedule:
+    - cron: '0 18 12 * *' # 13th 03:00 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the price map
+        run: python prices/build_prices.py
+      - name: Commit when prices changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add prices/prices.json
+          if git diff --cached --quiet; then echo 'No change'; exit 0; fi
+          git commit -m "Monthly price map $(date -u +%Y-%m)"
+          git push

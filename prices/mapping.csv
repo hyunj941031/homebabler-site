@@ -1,0 +1,216 @@
+ingredient_id,name_ko,source,keys,note
+rice-raw,쌀,kamis,쌀/10kg;쌀/10kg(햅쌀);쌀/20kg;쌀/20kg(햅쌀),
+glutinous-rice,찹쌀,kamis,찹쌀/일반계,
+yellow-soybean,백태,kamis,콩/흰 콩(국산),흰 콩=백태
+adzuki-beans,팥,kamis,팥/붉은 팥(국산),
+sweet-potato,고구마,kamis,고구마/밤,only 밤고구마 kind surveyed
+chestnut-sweet-potato-dry-type,밤고구마,kamis,고구마/밤,"품종 밤=밤고구마, not chestnut"
+potato,감자,kamis,감자/수미(노지);감자/수미(시설);감자/대지마,대지마 only at 중품
+napa-cabbage-whole,배추(통),kamis,배추/가을;배추/봄;배추/여름(고랭지);배추/월동,seasonal kinds; per 포기
+cabbage,양배추,kamis,양배추/양배추,per 포기
+spinach,시금치,kamis,시금치/시금치,
+lettuce,상추,kamis,상추/청;상추/적,green and red
+red-leaf-lettuce,적상추,kamis,상추/적,적상추
+eolgari-young-napa-cabbage,얼갈이배추,kamis,얼갈이배추/얼갈이배추,
+whole-watermelon,수박(통),kamis,수박/수박,per piece
+korean-melon,참외,kamis,참외/참외,per 10 pieces
+cucumber,오이,kamis,오이/가시계통;오이/다다기계통;오이/취청,per 10 pieces; all kinds
+gasi-cucumber-spiny,가시오이,kamis,오이/가시계통,per 10 pieces
+baekdadagi-cucumber-light-green,백다다기오이,kamis,오이/다다기계통,per 10 pieces
+chwicheong-cucumber-dark-green,취청오이,kamis,오이/취청,per 10 pieces
+zucchini-aehobak,애호박,kamis,호박/애호박,per piece
+zucchini,주키니,kamis,호박/쥬키니,쥬키니=주키니; per piece
+tomato,토마토,kamis,토마토/토마토,
+strawberry,딸기,kamis,딸기/딸기,
+korean-radish,무,kamis,무/가을;무/고랭지;무/봄;무/월동,seasonal kinds; per piece
+carrot,당근,kamis,당근/무세척;당근/무세척(국산),
+yeolmu-young-summer-radish,열무,kamis,열무/열무,
+dried-red-chili-peppers,건고추,kamis,건고추/햇산화건;건고추/화건,
+green-chili-bell-pepper,풋고추/피망,kamis,풋고추/풋고추(녹광 등);피망/청,entry covers 풋고추 and 피망
+shishito-peppers-kkwari-gochu,꽈리고추,kamis,풋고추/꽈리고추,
+cucumber-chili-mild,오이고추,kamis,풋고추/오이맛고추,오이맛고추=오이고추
+cheongyang-chili,청양고추,kamis,풋고추/청양고추,
+red-chili-pepper,홍고추,kamis,붉은고추/붉은고추,붉은고추=홍고추
+onion,양파,kamis,양파/양파;양파/햇양파,
+green-onion-daepa,대파,kamis,파/대파,
+scallion-jjokpa,쪽파,kamis,파/쪽파,
+ginger,생강,kamis,생강/국산,
+red-pepper-powder,고춧가루,kamis,고춧가루/국산;고춧가루/중국,domestic and Chinese
+water-dropwort,미나리,kamis,미나리/미나리,
+perilla-leaves,깻잎,kamis,깻잎/깻잎,
+bell-pepper,파프리카,kamis,파프리카/파프리카,
+red-bell-pepper,빨강 파프리카,kamis,파프리카/파프리카,color not split in KAMIS
+yellow-bell-pepper,노랑 파프리카,kamis,파프리카/파프리카,color not split in KAMIS
+orange-bell-pepper,주황 파프리카,kamis,파프리카/파프리카,color not split in KAMIS
+melon,멜론,kamis,멜론/멜론,per piece
+peeled-garlic,깐마늘,kamis,깐마늘(국산)/깐마늘(국산),
+baby-napa-cabbage,알배추,kamis,알배기배추/알배기배추,알배기배추=알배추; per 포기
+broccoli,브로콜리,kamis,브로콜리/브로콜리(국산),per piece
+sesame-seeds,깨(통깨),kamis,참깨/백색(국산);참깨/중국,참깨=통깨; 중국 only at 중품
+peanuts-shelled,땅콩,kamis,땅콩/국산;땅콩/수입,수입 only at 중품
+oyster-mushroom,느타리버섯,kamis,느타리버섯/느타리버섯,
+baby-oyster-mushrooms,애느타리버섯,kamis,느타리버섯/애느타리버섯,
+enoki-mushroom,팽이버섯,kamis,팽이버섯/팽이버섯,
+king-oyster-mushroom,새송이버섯,kamis,새송이버섯/새송이버섯,
+apple,사과,kamis,사과/쓰가루(아오리);사과/홍로;사과/후지,per 10 pieces; seasonal kinds
+korean-pear,배,kamis,배/신고;배/원황,per 10 pieces
+peach,복숭아,kamis,복숭아/백도,only 백도 surveyed; per 10 pieces
+white-peach,백도,kamis,복숭아/백도,per 10 pieces
+sweet-persimmon,단감,kamis,단감/단감,per 10 pieces
+banana,바나나,kamis,바나나/수입,
+kiwi,키위,kamis,참다래/국산;참다래/그린 뉴질랜드,alias 참다래=키위; per 10 pieces
+pineapple,파인애플,kamis,파인애플/수입,per piece
+orange,오렌지,kamis,오렌지/네이블 미국;오렌지/네이블 호주,per 10 pieces
+cherry-tomato,방울토마토,kamis,방울토마토/방울토마토,
+grape-tomato,대추방울토마토,kamis,방울토마토/대추방울토마토,
+lemon,레몬,kamis,레몬/수입,per 10 pieces
+cherry,체리,kamis,체리/수입,
+mango,망고,kamis,망고/수입,per piece
+avocado,아보카도,kamis,아보카도/수입,per piece
+dried-sea-mustard,미역(건),kamis,마른미역/마른미역,마른미역=미역(건)
+oysters,굴,kamis,굴/굴,
+salted-shrimp,새우젓,kamis,새우젓/새우젓,
+anchovy-fish-sauce,멸치액젓,kamis,멸치액젓/멸치액젓,
+salt,소금,kamis,천일염/천일염,sea salt (5kg)
+mussels,홍합,kamis,홍합/안깐홍합(냉장),in-shell only; 깐홍합 differs per g
+dried-kelp,다시마,kamis,건다시마/완도산,
+instant-cooked-rice-aseptic-pack,즉석밥,kamis,즉석밥/CJ 햇반 백미밥 210g×8개,8 x 210 g
+tofu,두부,kamis,두부/풀무원 국산콩 300g×2,2 x 300 g
+napa-cabbage-kimchi,배추김치,kamis,김치/대상 종가집 포기김치 2.8kg,2.8 kg
+gochujang,고추장,kamis,고추장/해찬들 우리쌀로만든 태양초고추장 1kg,1 kg
+doenjang,된장,kamis,된장/청정원 재래식 생된장 1kg,1 kg
+soy-sauce,간장,kamis,간장/샘표 양조간장 501 1.7L,1.7 L
+laver-gim,김,kamis,맛김(조미김)/동원에프앤비 양반 들기름김 5g×20봉,seasoned gim 20 x 5 g
+soybean-sprouts,콩나물,kamis,콩나물/풀무원 국산콩 콩나물 340g,340 g
+hairtail,갈치,kamis,갈치/국산(냉동);갈치/국산(냉장);갈치/수입산(냉동),per fish; grades 大/中/小
+mackerel,고등어,kamis,고등어/국산(냉동);고등어/국산(신선 냉장),per fish; salted 염장 and fillets excluded
+mandarin-gyul,귤,kamis,감귤/노지;감귤/시설,감귤=귤; per 10 pieces; grades M과/S과
+grape,포도,kamis,포도/캠벨얼리;포도/거봉;포도/MBA,dark grapes; 샤인머스켓 goes to 청포도
+green-grapes,청포도,kamis,포도/샤인머스켓,green seedless grape
+dried-anchovies,멸치(건),kamis,마른멸치/마른멸치,"grades are 대멸/중멸/세멸 (sizes), not in fallback order"
+dried-squid,건오징어,kamis,마른오징어/마른오징어,마른오징어=건오징어; per 10 squid
+pollack,명태/동태,kamis,명태/냉동(원양수입통합),per fish; 냉동가공 excluded
+frozen-pollock,동태(냉동 명태),kamis,명태/냉동(원양수입통합),동태=frozen 명태; per fish
+fresh-squid,오징어(생),kamis,물오징어/연근해(신선 냉장),물오징어=생오징어; per squid; frozen kinds excluded
+short-neck-clams,바지락,kamis,바지락/바지락,바지락/냉장 has no usable grade
+japanese-spanish-mackerel,삼치,kamis,삼치/냉동;삼치/냉장,per fish
+shrimp,새우,kamis,새우/흰다리(수입),per 10 shrimp
+abalone,전복,kamis,전복/전복,per 5; 전복/냉장 has no usable grade
+yellow-croaker,조기/굴비,kamis,조기/참조기(냉동);조기/참조기(신선 냉장);조기/굴비,per fish; 부세 excluded
+pacific-saury,꽁치,kamis,꽁치/냉동(수입),per 5 fish
+blue-crab,꽃게,kamis,꽃게/수꽃게(냉동);꽃게/수꽃게(냉장);꽃게/암꽃게(냉동);꽃게/암꽃게(냉장),male and female
+blue-crab-raw,꽃게(생),kamis,꽃게/수꽃게(냉장);꽃게/암꽃게(냉장),chilled only
+almonds-shelled,아몬드,kamis,아몬드/수입,
+walnuts-shelled,호두,kamis,호두/수입,
+smoked-duck,훈제오리,chamga,1등급 다향 훈제오리(500g);스모크델리 훈제오리(500g);의성마늘 훈제오리 슬라이스(400g),
+curry-roux-powder,카레(고형/분말),chamga,오뚜기카레 순한맛(100g);청정원 카레여왕 구운마늘&양파(108g);청정원 카레여왕 비프카레(160g),powder curry; 3분 retort excluded
+eggs,계란,chamga,CJ 1등급 깨끗한 계란(10개);CJ 1등급 깨끗한 계란(15개);CJ 동물복지 유정란(15개);목초를 먹고 자란 건강한 닭이 낳은 달걀(15개);청정원 동물복지 청정유정란(15개);청정원 자유방목 동물복지 유정란(10개);청정원 행복놀이터 동물복지 유정란(15개);풀무원 동물복지 목초란(10개);풀무원 동물복지 목초란(15개);풀무원 동물복지 유정란(10개),per egg
+fresh-naengmyeon-noodles,냉면 생면,chamga,CJ 동치미물냉면(4인);CJ 함흥 비빔냉면(2인);풀무원 평양냉면(4인);풀무원 함흥 비빔냉면(2인),fresh-noodle kits incl. broth/sauce; count in 인분; dried 둥지 excluded
+frozen-fried-rice,냉동 볶음밥,chamga,"CJ 햇반 스팸김치볶음밥(440g);오뚜기 맛있는 새우볶음밥(용기, 230g);풀무원 통새우 볶음밥(450g)",
+soybean-sprouts,콩나물,chamga,CJ 행복한콩 안심아삭 콩나물(380g);청정원 전주 콩나물(400g),
+canned-fruit,과일 통조림,chamga,Dole 파인애플 슬라이스(836g);델몬트 후레쉬컷 슬라이스 파인애플(836g);동원 황도 슬라이스(400g);알쿠니아 황도(840g);오뚜기 황도(400g),canned pineapple/peach
+hairtail,갈치,chamga,"갈치(냉동, 100g);갈치(생물, 100g)",fresh and frozen
+potato,감자,chamga,"감자(껍질 있는 감자, 100g)",
+sesame-seeds,깨(통깨),chamga,경천 시골볶음참깨(230g);오뚜기 옛날 볶음참깨(100g);오뚜기 옛날 볶음참깨(200g);청오 유기농 발아 볶음참깨(200g);한생 친정엄마 볶음참깨(500g),roasted 참깨
+sweet-potato,고구마,chamga,"고구마(껍질 있는 밤고구마, 100g);고구마(껍질 있는 호박고구마, 100g)",
+chestnut-sweet-potato-dry-type,밤고구마,chamga,"고구마(껍질 있는 밤고구마, 100g)",
+moist-sweet-potato-pumpkin-type,호박고구마,chamga,"고구마(껍질 있는 호박고구마, 100g)",
+mackerel,고등어,chamga,"고등어(생물, 300~500g)",per fish (300-500 g)
+frozen-breaded-pork-cutlet-raw,"냉동 돈가스(생, 빵가루 입힌)",chamga,고메 바삭튀겨낸 통등심돈카츠(450g);동원 퀴진 크리스피 돈까스 통등심(480g);롯데 쉐푸드 등심 통돈까스(300g);오뚜기 등심돈까스(500g);풀무원 통등심돈카츠(450g),frozen breaded cutlets; some pre-fried
+chicken-nuggets-patties,치킨너겟·패티,chamga,고메 크리스피 너겟(450g);오뚜기 크런치 치킨너겟(480g);하림 용가리치킨(450g);하림 통가슴살 치킨너겟(500g),
+frozen-dumplings-store-bought,냉동만두(시판),chamga,고향만두(900g);비비고 왕교자(1.12kg);풀무원 얄피꽉찬 고기만두(800g);풀무원 얄피꽉찬 쌀물만두(1kg),
+wheat-flour,밀가루,chamga,곰표 밀가루 중력다목적용(1kg);곰표 우리밀밀가루 중력분(900g);백설 중력 밀가루(1kg);큐원 중력 밀가루(1kg);해표 우리밀 밀가루(750g);해표 중력 밀가루(1kg),all-purpose (중력); 찰밀가루 excluded
+cake-flour,박력분,chamga,백설 박력 밀가루(1kg);큐원 박력 밀가루(1kg),
+bread-flour,강력분,chamga,큐원 강력 밀가루(1kg),
+tofu,두부,chamga,국산콩두부 부침용(380g);국산콩두부 찌개용(380g);행복한콩 부침두부(300g);행복한콩 찌개두부(300g),generic 두부 = 부침용+찌개용 packs
+firm-tofu,부침두부,chamga,국산콩두부 부침용(380g);행복한콩 부침두부(300g),
+soft-tofu-2,찌개두부,chamga,국산콩두부 찌개용(380g);행복한콩 찌개두부(300g),
+makgeolli,막걸리,chamga,국순당 생막걸리(750ml);국순당 우국생(750ml);서울장수생막걸리(750ml),
+imitation-crab-surimi,맛살(게맛살),chamga,김밥용 크래미(120g);대림 게맛살 큰잔치(216g);대림 게맛살 큰잔치(300g);동원 싱싱맛살 실속(500g),
+rice-raw,쌀,chamga,김천 금물쌀(10kg);당진 해나루쌀 특등급(10kg);당찬진미 특등급(10kg);대왕님표 여주 진상미(10kg);대왕님표 여주 진상미(4kg);바른고을 의성진쌀(10kg);임금님표 이천쌀 특등급(10kg);임금님표 이천쌀(4kg);철원 오대쌀(10kg),white rice
+brown-rice,현미,chamga,불릴필요없는 현미(2kg);현미(3kg),
+perilla-leaves,깻잎,chamga,깻잎(100g),
+tea-bags,티백(차),chamga,남양 17차 티백(80개입);동서현미녹차(100개입),per tea bag
+milk,우유,chamga,남양 아인슈타인 무항생제 우유(900ml);남양유업 맛있는우유GT(900ml);덴마크 대니쉬우유 오리지널(900ml);매일우유 오리지널(900ml);서울우유 흰우유(1L);파스퇴르우유 후레쉬(900ml),plain white milk; goat/lactose-free/low-fat excluded
+lactose-free-milk,락토프리우유,chamga,매일 소화가 잘되는 우유(930ml),
+low-fat-milk,저지방우유,chamga,매일우유 저지방 1%(900ml);서울우유 저지방 우유(1L),
+instant-ramyeon,라면,chamga,너구리(5개입);맛있는라면(5개입);삼양라면(5개입);신라면(5개입);안성탕면(5개입);열라면(5개입);일품 해물라면(5개입);진라면 매운맛(5개입);진라면 순한맛(5개입);틈새라면(5개입),"5-pack bags, per pack; cup ramyeon excluded"
+instant-coffee,인스턴트 커피,chamga,네스카페 수프리모 골드 마일드 커피믹스(240개입);맥스웰 하우스 오리지날(180개입);맥심 모카골드 마일드(200개입);맥심 모카골드 제로슈거(50개입);맥심 슈프림골드 커피믹스(170개입);맥심 화이트골드 커피믹스(250개입);카누 디카페인 아메리카노(30개입);카누 마일드 로스트 아메리카노(30개입);프렌치카페 카페믹스 스테비아(100개입);프렌치카페 카페믹스(220개입),"per stick; mostly coffee mix, 카누 = black instant"
+crackers,크래커,chamga,아이비(309g);참크래커(280g),
+oyster-mushroom,느타리버섯,chamga,느타리버섯(100g),
+soy-milk,두유,chamga,달콤한 베지밀 비(16팩);달콤한 삼육두유 B(16팩);매일두유 99.9(12팩),per carton
+carrot,당근,chamga,"당근(흙당근, 100g)",
+fish-cake-eomuk,어묵,chamga,대림선어묵 부산어묵 마당놀이(200g);대림선어묵 부산어묵 마당놀이(300g);삼호어묵 안심얇은사각(400g);삼호어묵 정통어묵탕(336g),어묵탕 pack incl. soup base
+green-onion-daepa,대파,chamga,"대파(흙대파, 500~800g)",per bunch (500-800 g)
+shrimp,새우,chamga,대하(100g);흰다리새우(100g),
+sausage,소시지,chamga,더 건강한 그릴후랑크(600g);백설 그릴 비엔나(560g);의성마늘 빅그릴 비엔나(600g);주부9단 프랑크소시지(900g),
+sliced-cheese,치즈(슬라이스),chamga,덴마크 짜지않은 치즈 오리지널(14매);드빈치 뼈가튼튼 고칼슘치즈(15매);매일유업 뼈로가는 칼슘치즈(270g);서울우유 체다슬라이스치즈(270g);서울우유 체다슬라이스치즈(360g),per slice where 매
+fruit-juice-opened,주스(냉장/개봉),chamga,델몬트 오렌지(1.5L);미닛메이드 오렌지(1.5L),orange juice
+honey,꿀,chamga,동서 벌꿀(600g);동서 벌꿀(900g),
+ham,햄,chamga,동원 그릴리 델리햄 김밥용(150g);의성마늘 한입슬라이스햄(60g);주부9단 불고기햄(300g),
+seasoned-squid-octopus-jeotgal,오징어젓/낙지젓,chamga,동원 낙지젓(180g);정성식품 오징어젓(400g);한성 낙지젓갈(150g);한성 오징어젓갈(150g),
+cooking-oil,식용유,chamga,동원 카놀라유(850ml);동원 포도씨유(850ml);백설 카놀라유(900ml);백설 콩기름(1.5L);백설 포도씨유(900ml);오뚜기 카놀라유(900ml);오뚜기 콩기름(900ml);해표 맑고 신선한 식용유(900ml);해표 카놀라유(900ml);해표 포도씨유(900ml),"soybean, canola, grapeseed"
+canned-tuna-opened,참치캔(개봉 후),chamga,동원참치 라이트스탠다드(150g);동원참치 라이트스탠다드(4캔);사조참치 살코기 안심따개(150g);사조참치 살코기 안심따개(4캔);오뚜기 가벼운참치 더마일드(4캔),entry is the opened-can state; same product
+pork-belly-shoulder,돼지고기(삼겹살/목살),chamga,돼지고기 목살(100g);돼지고기 삼겹살(100g),
+laver-gim,김,chamga,들기름 재래 도시락김(12봉);양반 들기름김 올리브김 복합기획(16봉),seasoned gim packs
+yogurt,요구르트,chamga,바이오 플레인 요거트(4개);요플레 오리지널(4개);이오(5개),plain only; fruit flavours excluded; 이오 = drinkable
+peeled-garlic,깐마늘,chamga,"마늘(깐마늘, 100g)",
+peanuts-shelled,땅콩,chamga,머거본 볶음땅콩(300g),roasted
+korean-radish,무,chamga,"무(줄기 없는 무, 1.5kg)",
+salmon-fillet-raw,연어(생 필렛),chamga,프리미엄 파타고니아 항공직송 생연어 필렛(500g);항공직송 동원생연어(350g),
+fresh-salmon,생연어,chamga,프리미엄 파타고니아 항공직송 생연어 필렛(500g);항공직송 동원생연어(350g),
+napa-cabbage-whole,배추(통),chamga,배추(1.5~2kg),per head
+pancake-frying-mix,부침가루/튀김가루,chamga,백설 5가지 재료 부침가루(1kg);오뚜기 부침가루(1kg),
+brown-sugar,흑설탕,chamga,백설 흑설탕(1kg);청정원 유기농 흑설탕(454g);큐원 흑설탕(1kg),갈색/황설탕 excluded
+sugar,설탕,chamga,백설 하얀설탕(1kg);큐원 하얀설탕(1kg),xylose sugars excluded
+vinegar,식초,chamga,백설 건강발효 사과식초(800ml);백설 건강발효 현미식초(800ml);오뚜기 사과식초(900ml),
+sesame-oil,참기름,chamga,백설 고소함가득 참기름(320ml);오뚜기 참기름(320ml),
+salt,소금,chamga,백설 구운소금(500g);해표 꽃소금(1kg),맛소금 (MSG) excluded
+thin-wheat-noodles,소면,chamga,백설 소면(900g);옛날국수 소면(900g),
+dried-noodles,국수(건면),chamga,백설 소면(900g);옛날국수 소면(900g),소면 as typical dried 국수
+bouillon-cubes,고형 육수(부용),chamga,백설 쇠고기 다시다(300g);청정원 맛선생 국내산해물(250g),"granulated stock, closest to 부용"
+corn-syrup-oligosaccharide-syrup,물엿/올리고당,chamga,백설 요리 올리고당(1.2kg);오뚜기 옛날 물엿(1.2kg);청정원 물엿(1.2kg);큐원 요리 올리고당(1.2kg);해표 물엿(1.2kg),
+sweet-potato-glass-noodles,당면,chamga,백설 자른 햇당면(300g);옛날 자른당면(300g),
+dry-pasta,파스타(건면),chamga,백설 파스타(500g);오뚜기 프레스코 스파게티(500g);청정원 스파게티(500g);폰타나 이탈리아 캄파니아 스파게티(500g),
+bacon,베이컨,chamga,백설 햄스빌 두툼한 굿베이컨(340g);백설 햄스빌 베이컨(330g);전G베이컨(200g);주부9단 베이컨(180g);청정원 담백하고 건강한 베이컨(80g),
+jam-jelly,잼,chamga,복음자리 딸기잼(380g);오뚜기 딸기잼(500g),
+napa-cabbage-kimchi,배추김치,chamga,비비고 포기배추김치(2.6kg);양반 포기김치(1.9kg);종가 전라도 포기김치(2.8kg),
+unsalted-butter,무염버터,chamga,상하목장 슬로우버터 무염(100g);알라 무염버터(400g);파오리 그란본따 무염 버터(250g),
+butter,버터,chamga,서울우유 버터(450g);파스퇴르 프리미엄 홈버터(450g);폰테라 앵커버터(227g),regular butter; 무염 mapped separately
+doenjang,된장,chamga,샘표 토장(900g);순창 재래식안심생된장(1kg);해찬들 재래식 된장(1kg),토장 = doenjang type
+gochujang,고추장,chamga,순창 100% 현미 태양초 찰고추장(1kg);순창 100% 현미 태양초 찰고추장(500g);해찬들 100% 태양초 우리쌀 고추장(1kg),
+canned-luncheon-meat-opened,스팸 캔(개봉 후),chamga,스팸 클래식(200g),entry is the opened-can state
+ready-to-eat-cereal,시리얼,chamga,스페셜K 오리지널(480g);켈로그 콘푸로스트(600g);포스트 콘푸라이트(600g),
+soft-drinks,탄산음료,chamga,스프라이트(1.5L);칠성사이다 제로(1.5L);코카콜라(1.8L);펩시콜라(1.8L),plain sparkling water excluded
+spinach,시금치,chamga,시금치(250~400g),per bunch (250-400 g)
+margarine,마가린,chamga,식물성 마가린(200g);옥수수 마가린(200g),
+sand-lance-fish-sauce,까나리액젓,chamga,아름찬 3년숙성 국산 까나리액젓(1kg);청정원 서해안 까나리액젓 골드(250g);청정원 서해안 까나리액젓 골드(750g);하선정 까나리액젓(400g);하선정 까나리액젓(800g),
+anchovy-fish-sauce,멸치액젓,chamga,아름찬 3년숙성 국산 멸치액젓(1kg);청정원 남해안 멸치액젓 골드(750g);청정원 대나무숙성 멸치액젓(750g);하선정 멸치액젓 골드(400g);하선정 멸치액젓 골드(800g),
+zucchini-aehobak,애호박,chamga,애호박,per piece; no capacity
+cabbage,양배추,chamga,양배추,per head; no capacity
+button-mushroom,양송이버섯,chamga,양송이버섯(100g),
+soy-sauce,간장,chamga,양조간장 501(500ml);진간장 금F3(860ml),
+onion,양파,chamga,"양파(껍질 있는 망포장, 1.5kg)",
+wasabi-paste-tube,와사비(튜브),chamga,에스앤비 생와사비(43g);오뚜기 생와사비(43g);오뚜기 연와사비(35g);움트리 생와사비(120g);청정원 생와사비(40g),
+mayonnaise,마요네즈,chamga,오뚜기 고소한 골드 마요네즈(500g);청정원 고소한 마요네즈(500g),
+dried-sea-mustard,미역(건),chamga,오뚜기 옛날 미역(100g);오뚜기 옛날 자른미역(50g);풀무원 자른미역(50g),
+ketchup,케첩,chamga,오뚜기 토마토 케찹(500g);청정원 진한 토마토 케찹(500g),
+instant-cooked-rice-aseptic-pack,즉석밥,chamga,오뚜기밥(210g);오뚜기밥(3개입);오뚜기밥(6개입) ;햇반(210g);햇반(3개입);햇반(6개입),죽/컵반/볶음밥 excluded; 오뚜기밥(6개입) key keeps the source trailing space
+cucumber,오이,chamga,오이(백다다기),per piece; no capacity
+baekdadagi-cucumber-light-green,백다다기오이,chamga,오이(백다다기),per piece; no capacity
+fresh-squid,오징어(생),chamga,"오징어(생물, 200~300g)",per squid (200-300 g)
+beef-grilling-cuts,소고기(구이용),chamga,"쇠고기 등심(1+등급, 100g);쇠고기 등심(1등급, 100g)",등심; 불고기용 excluded
+scallion-jjokpa,쪽파,chamga,쪽파(흙쪽파),per bunch; no capacity
+soju,소주,chamga,참이슬 오리지널(360ml);참이슬 후레쉬(360ml);처음처럼(360ml),
+yellow-croaker,조기/굴비,chamga,참조기(200~400g),per fish; 부세 excluded
+bread-sliced-bread,빵/식빵,chamga,촉촉한 우유식빵(330g);탕종숙식빵(420g),sliced loaves; rolls and filled buns excluded
+red-pepper-powder,고춧가루,chamga,친정엄마 매운 고춧가루(200g);친정엄마 순한 고춧가루(200g);햇님마을 영양농산 태양초 고춧가루(1kg);햇님마을 영양농산 태양초 고춧가루(250g),
+beer,맥주,chamga,제주 위트 에일(500ml);카스 프레쉬(500ml);카스 프레쉬(6캔);테라(500ml);하이트 엑스트라 콜드(500ml);하이트 엑스트라 콜드(6캔),6캔 = per can
+ice-cream,아이스크림,chamga,돼지바(70ml);롯데 월드콘 바닐라(160ml);메로나(75ml);빙그레 떡붕어 싸만코(150ml);투게더 오리지널 바닐라(900ml);해태 바밤바(70ml);해태 부라보콘 바닐라(160ml),"tub, bars and cones"
+green-chili-bell-pepper,풋고추/피망,chamga,풋고추(100g),
+whole-chicken,닭고기(통닭),chamga,하림 참진 토종닭백숙(1.05kg),raw whole chicken for 백숙
+lettuce,상추,chamga,적상추(100g),only 적상추 sold
+red-leaf-lettuce,적상추,chamga,적상추(100g),
+salted-pollack-roe,명란젓,chamga,정성식품 백명란젓(300g),
+salad-dressing-bottled,샐러드 드레싱,chamga,청정원 발사믹 드레싱(325g);청정원 오리엔탈 드레싱(325g),
+ssamjang,쌈장,chamga,청정원 순창 양념듬뿍 쌈장(500g);해찬들 사계절 쌈장(500g);해표 순창궁 양념쌈장(500g),
