@@ -5,17 +5,18 @@ Inputs
   - data.go.kr file datasets, downloaded through the portal's own download flow (no key):
       참가격 생필품 가격 (15083256, monthly) and KAMIS 월별 농축수산물 소매가격 (15087482, yearly)
     or local copies with --chamga / --kamis.
-  - mapping.csv (hand-reviewed ingredient -> source keys) and manual*.csv (hand-researched prices).
+  - mapping.csv (hand-reviewed ingredient -> source keys).
+    Shop prices (the old manual*.csv) are not used: no shop's terms allow it (F254,
+    evidence/2026-12-17-store-terms-check.md); the app learns those foods from the user's own receipts.
 Output
   - prices.json: { version, built, sources, items: { ingredientId: { per100g?, perPiece?, packGrams?, packPieces?,
-    src, asOf, detail, where?, url? } } }. Regional values are added once a keyed API is configured.
+    src, asOf, detail } } }. Regional values are added once a keyed API is configured.
 Rules
   - KAMIS: rows of the 상품 grade; a pair without 상품 uses the first grade in GRADE_FALLBACK. Value = median over
     the 12 monthly averages of all mapped pairs. Weight units give per100g; count units (개, 마리, 포기…) perPiece.
   - 참가격: regular-price rows only (no sale, no 1+1). Per product: median over stores, divided by the capacity in
     its name (g/ml/L/kg -> per100g; 개/개입/입/구/매/봉/캔/팩 -> perPiece). Per ingredient: median across products.
   - Both sources: KAMIS for fresh food; 참가격 for packaged goods (KAMIS codes 8xx are packaged).
-  - manual rows fill ingredients no survey covers; they keep their own date and store.
   - Regions (F121), only with the env var DATA_GO_KR_KEY (data.go.kr key, a GitHub Actions secret):
       KAMIS comes from the monthly API (B552845/perYearMonth, 소매, the last 12 finished months, 22 cities mapped to
       시·도); 전국 = per month the median over cities, then the 12-month median. 참가격 stores get their 시·도 from
@@ -29,7 +30,6 @@ Fails loudly (non-zero exit) on a download, parse or check problem; the old pric
 import argparse
 import csv
 import datetime as dt
-import glob
 import io
 import json
 import os
@@ -305,7 +305,7 @@ def won(x):
     return int(round(x)) if x else None
 
 
-def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, manual, store_region=None, kamis_name='',
+def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, store_region=None, kamis_name='',
           kamis_fallback=None):
     """kamis_rows: normalised rows (kamis_file_rows or kamis_api_rows). kamis_fallback: (file rows, period) used for
     pairs the API doesn't have (it names a few kinds differently, e.g. 단감/부유 vs 단감/단감)."""
@@ -392,25 +392,6 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, manual, st
             entry['regional'] = c['regional']
         items[iid] = entry
 
-    for row in manual:
-        iid = row['ingredient_id']
-        if iid in items or not row['price_won'].strip():
-            continue
-        price, qty, unit = float(row['price_won']), float(row['qty'] or 1), row['unit']
-        if price <= 0 or qty <= 0:
-            problems.append(f'{iid}: manual price or qty not positive')
-            continue
-        entry = {'src': 'manual', 'asOf': row['checked_on'][:7], 'where': row['where'], 'url': row['url'],
-                 'detail': row['note'][:60]}
-        if unit in ('g', 'ml'):
-            entry.update(per100g=won(price / qty * 100), packGrams=round(qty))
-        elif unit == 'piece':
-            entry.update(perPiece=won(price / qty), packPieces=round(qty))
-        else:
-            problems.append(f'{iid}: manual unit {unit!r}')
-            continue
-        items[iid] = entry
-
     return {
         'version': 1,
         'built': dt.date.today().isoformat(),
@@ -420,7 +401,6 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, manual, st
                       else f'https://www.data.go.kr/data/{KAMIS_PK}/fileData.do'},
             'chamga': {'name': '한국소비자원 참가격 생필품 가격', 'file': chamga_name, 'regional': bool(store_region),
                        'url': f'https://www.data.go.kr/data/{CHAMGA_PK}/fileData.do'},
-            'manual': {'name': '직접 조사 (판매처와 조사일은 재료마다 표시)'},
         },
         'items': dict(sorted(items.items())),
     }, problems
@@ -474,8 +454,7 @@ def main():
         except Exception as e:  # noqa: BLE001 - as above
             print(f'warning: 참가격 store API failed, no 참가격 regions: {e}', file=sys.stderr)
     mapping = read_rows(os.path.join(HERE, 'mapping.csv'))
-    manual = [r for p in sorted(glob.glob(os.path.join(HERE, 'manual*.csv'))) for r in read_rows(p)]
-    result, problems = build(read_csv(chamga_raw), chamga_name, kamis_rows, kamis_as_of, mapping, manual,
+    result, problems = build(read_csv(chamga_raw), chamga_name, kamis_rows, kamis_as_of, mapping,
                              store_region, kamis_name, fallback)
     for p in problems:
         print('warning:', p, file=sys.stderr)
