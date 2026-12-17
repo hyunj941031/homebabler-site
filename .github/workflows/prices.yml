@@ -1,5 +1,5 @@
 # 가격 맵 every 2 weeks (fridge-app F120, F253, specs/food-cost.md AC3): rebuilds prices/prices.json from 참가격 + KAMIS
-# (data.go.kr) and mapping.csv (no shop prices, F254); with the DATA_GO_KR_KEY secret it adds 시·도 prices (F121), and commits it so GitHub Pages serves the new file.
+# (data.go.kr) + hand-checked rows (manual-*.csv); with the DATA_GO_KR_KEY secret it adds 시·도 prices (F121), and commits it so GitHub Pages serves the new file.
 # Runs on the 13th and 27th (참가격 publishes around the 11th; the public sources are monthly, so the 27th run
 # usually finds no change and commits nothing) and on demand. A failed download fails the run and the
 # published file stays as it was.
