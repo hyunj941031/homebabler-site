@@ -1,0 +1,55 @@
+# Hand price survey reminder (fridge-app F257, specs/price-inflation.md): on the 1st of each month, if the newest
+# checked_on in prices/manual-*.csv is 3 or more months old and no reminder is open, opens an issue assigned to the
+# repo owner. GitHub then emails the owner (Settings > Notifications > Email must be on for "Participating").
+# Closing the issue after a survey is enough; the next one opens 3 months after the newest check.
+name: Price survey reminder
+on:
+  schedule:
+    - cron: '0 0 1 * *' # 1st of the month 09:00 KST
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Months since the last hand check
+        id: age
+        run: |
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
+          import csv, datetime as dt, glob
+          days = [r['checked_on'][:10] for p in glob.glob('prices/manual*.csv') for r in csv.DictReader(open(p, encoding='utf-8'))
+                  if r['price_won'].strip()]
+          last = dt.date.fromisoformat(max(days))
+          oldest = min(days)
+          t = dt.date.today()
+          months = (t.year - last.year) * 12 + t.month - last.month - (t.day < last.day)
+          print(f'last={last}'); print(f'oldest={oldest}'); print(f'months={months}'); print(f'count={len(days)}')
+          EOF
+      - name: Open a reminder issue
+        if: steps.age.outputs.months >= 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LAST: ${{ steps.age.outputs.last }}
+          OLDEST: ${{ steps.age.outputs.oldest }}
+          COUNT: ${{ steps.age.outputs.count }}
+        run: |
+          gh label create price-survey --color FBCA04 --description '가격 직접 조사 알림' --force
+          if [ -n "$(gh issue list --label price-survey --state open --json number --jq '.[].number')" ]; then
+            echo 'A reminder is already open'; exit 0
+          fi
+          cat > body.md <<EOF
+          가격을 직접 확인할 때예요. 마지막 조사: ${LAST} (가장 오래된 가격: ${OLDEST}, 손으로 확인한 가격 ${COUNT}개).
+
+          조사하지 못한 가격은 그동안 식품 물가지수만큼 올려서 보여 주고 있어요. 그래도 3개월마다 직접 확인하면 실제와 더 가까워져요.
+
+          1. fridge-app 폴더에서 Claude Code에 \`가격 조사 시작\`이라고 말하거나, 직접 \`python scripts/price_survey.py make --top 60\`을 실행해요.
+          2. 만들어진 표를 열고, 링크의 상품 페이지를 사람이 직접 보고 \`새 가격(원)\`을 적어요. 프로그램으로 가격을 긁어 오면 쇼핑몰 약관 위반이에요.
+          3. \`python scripts/price_survey.py apply <표 파일>\`로 확인한 다음 \`--write\`로 반영하고, 가격 지도를 다시 만들어요.
+          4. 다 했으면 이 이슈를 닫아 주세요.
+          EOF
+          gh issue create --title "가격 직접 조사할 때예요 (마지막 조사 ${LAST})" --body-file body.md --label price-survey \
+            --assignee "${{ github.repository_owner }}"

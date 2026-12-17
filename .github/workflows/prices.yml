@@ -1,5 +1,7 @@
 # 가격 맵 every 2 weeks (fridge-app F120, F253, specs/food-cost.md AC3): rebuilds prices/prices.json from 참가격 + KAMIS
-# (data.go.kr) + hand-checked rows (manual-*.csv); with the DATA_GO_KR_KEY secret it adds 시·도 prices (F121), and commits it so GitHub Pages serves the new file.
+# (data.go.kr) + hand-checked rows (manual-*.csv); with the DATA_GO_KR_KEY secret it adds 시·도 prices (F121), with the
+# KOSIS_API_KEY secret it scales hand prices by food CPI (F256, saved in prices/cpi.json), and commits both so GitHub
+# Pages serves the new file.
 # Runs on the 13th and 27th (참가격 publishes around the 11th; the public sources are monthly, so the 27th run
 # usually finds no change and commits nothing) and on demand. A failed download fails the run and the
 # published file stays as it was.
@@ -19,16 +21,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test the build rules
+        run: python -m unittest discover -s prices -p 'test_*.py'
       - name: Build the price map
         run: python prices/build_prices.py
         env:
           # data.go.kr key (repo secret): KAMIS monthly API + 참가격 store regions; without it the build is 전국 only
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          # KOSIS OpenAPI key (repo secret): food CPI for hand prices; without it the last cpi.json is used, if any
+          KOSIS_API_KEY: ${{ secrets.KOSIS_API_KEY }}
       - name: Commit when prices changed
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add prices/prices.json
+          if [ -f prices/cpi.json ]; then git add prices/cpi.json; fi
           if git diff --cached --quiet; then echo 'No change'; exit 0; fi
           git commit -m "Price map $(date -u +%Y-%m-%d)"
           git push

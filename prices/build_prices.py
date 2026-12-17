@@ -16,6 +16,11 @@ Rules
     its name (g/ml/L/kg -> per100g; 개/개입/입/구/매/봉/캔/팩 -> perPiece). Per ingredient: median across products.
   - Both sources: KAMIS for fresh food; 참가격 for packaged goods (KAMIS codes 8xx are packaged).
   - manual rows fill ingredients no survey covers; they keep their own date and store.
+  - Inflation (F256, specs/price-inflation.md): with the env var KOSIS_API_KEY, each manual price is multiplied by
+    CPI(latest month) / CPI(checked month) of its cpi_group (농산물, 축산물, 수산물, 가공식품) from KOSIS table
+    DT_1J22112 (품목성질별 소비자물가지수, 2020=100) and rounded to 10원; the entry then carries adjusted (CPI month)
+    and factor. The series is saved to cpi.json; when KOSIS fails the build uses that file and warns. Without either,
+    hand prices stay as checked.
   - Regions (F121), only with the env var DATA_GO_KR_KEY (data.go.kr key, a GitHub Actions secret):
       KAMIS comes from the monthly API (B552845/perYearMonth, 소매, the last 12 finished months, 22 cities mapped to
       시·도); 전국 = per month the median over cities, then the 12-month median. 참가격 stores get their 시·도 from
@@ -23,7 +28,8 @@ Rules
       needs MIN_REGION_ROWS observations. If an API call keeps failing, the build falls back to the files (전국 only)
       and says so.
 Run
-  python build_prices.py [--chamga file.csv] [--kamis file.csv] [--out prices.json]   (DATA_GO_KR_KEY optional)
+  python build_prices.py [--chamga file.csv] [--kamis file.csv] [--out prices.json]
+  (DATA_GO_KR_KEY and KOSIS_API_KEY optional)
 Fails loudly (non-zero exit) on a download, parse or check problem; the old prices.json is then left as it was.
 """
 import argparse
@@ -58,6 +64,12 @@ AREA_WORDS = [('서울', '서울'), ('부산', '부산'), ('대구', '대구'), 
               ('충남', '충남'), ('전북', '전북'), ('전라북', '전북'), ('경상북', '경북'), ('경북', '경북'), ('경상남', '경남'),
               ('경남', '경남'), ('제주', '제주'), ('전라남', '전남'), ('전남', '전남'), ('광주', '광주')]
 SPACES = re.compile(r'\s+')
+# F256: CPI by commodity nature on KOSIS; groups are found by their names, so codes need not be hard-coded
+KOSIS_URL = 'https://kosis.kr/openapi/Param/statisticsParameterData.do'
+KOSIS_TABLE = 'DT_1J22112'
+CPI_GROUPS = ('농산물', '축산물', '수산물', '가공식품')
+CPI_MONTHS = 60  # months fetched; a price checked before that keeps factor 1
+CPI_FILE = os.path.join(HERE, 'cpi.json')
 
 
 def api_get(base, params, key, tries=5):
@@ -143,6 +155,65 @@ def fetch(pk):
     body = get(f"https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId={info['atchFileId']}"
                f"&fileDetailSn={info['fileDetailSn']}")
     return body, info['dataSetFileDetailInfo'].get('dataNm', '')
+
+
+def kosis_cpi(key, months=CPI_MONTHS):
+    """{group: {'YYYY-MM': index}} for CPI_GROUPS from KOSIS. Raises on any problem (the caller falls back)."""
+    params = {'method': 'getList', 'apiKey': key, 'orgId': '101', 'tblId': KOSIS_TABLE, 'objL1': 'ALL',
+              'itmId': 'ALL', 'prdSe': 'M', 'newEstPrdCnt': str(months), 'format': 'json', 'jsonVD': 'Y'}
+    req = urllib.request.Request(KOSIS_URL + '?' + urllib.parse.urlencode(params), headers=UA)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        data = json.loads(r.read().decode('utf-8'))
+    return cpi_series(data)
+
+
+def cpi_series(data):
+    """Parses a KOSIS statisticsParameterData JSON answer into {group: {'YYYY-MM': index}}."""
+    if isinstance(data, dict):  # KOSIS reports errors as {"err": "...", "errMsg": "..."}
+        raise RuntimeError(f"KOSIS error {data.get('err')}: {data.get('errMsg')}")
+    out = {g: {} for g in CPI_GROUPS}
+    for row in data:
+        name = SPACES.sub('', str(row.get('C1_NM', '')))
+        item = SPACES.sub('', str(row.get('ITM_NM', '')))
+        value = str(row.get('DT', '')).strip()
+        if name in out and item in ('지수', '소비자물가지수') and value not in ('', '-'):
+            p = str(row['PRD_DE'])
+            out[name][f'{p[:4]}-{p[4:6]}'] = float(value)
+    missing = [g for g, s in out.items() if not s]
+    if missing:
+        raise RuntimeError(f'KOSIS {KOSIS_TABLE}: no index rows for {missing}')
+    return out
+
+
+def load_cpi(key):
+    """CPI series from KOSIS (then saved to CPI_FILE) or, if that fails, the last saved file; None without either."""
+    if key:
+        try:
+            series = kosis_cpi(key)
+            with open(CPI_FILE, 'w', encoding='utf-8') as f:
+                json.dump({'table': KOSIS_TABLE, 'series': series}, f, ensure_ascii=False, indent=1, sort_keys=True)
+                f.write('\n')
+            print(f"KOSIS CPI: latest {max(series['가공식품'])}")
+            return series
+        except Exception as e:  # noqa: BLE001 - inflation is optional (AC4); the saved series is used instead
+            print(f'warning: KOSIS CPI failed, using the saved {os.path.basename(CPI_FILE)}: {e}', file=sys.stderr)
+    if os.path.exists(CPI_FILE):
+        with open(CPI_FILE, encoding='utf-8') as f:
+            return json.load(f)['series']
+    if key:
+        print('warning: no saved CPI either; hand prices stay as checked', file=sys.stderr)
+    return None
+
+
+def cpi_factor(series, group, checked):
+    """(factor, CPI month) for a price checked in 'YYYY-MM'; (1.0, None) when there is nothing to apply (AC3)."""
+    s = (series or {}).get(group)
+    if not s:
+        return 1.0, None
+    latest = max(s)
+    if checked >= latest or checked not in s:
+        return 1.0, None
+    return s[latest] / s[checked], latest
 
 
 def read_csv(raw):
@@ -306,7 +377,7 @@ def won(x):
 
 
 def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, manual, store_region=None, kamis_name='',
-          kamis_fallback=None):
+          kamis_fallback=None, cpi=None):
     """kamis_rows: normalised rows (kamis_file_rows or kamis_api_rows). kamis_fallback: (file rows, period) used for
     pairs the API doesn't have (it names a few kinds differently, e.g. 단감/부유 vs 단감/단감)."""
     kv = kamis_values(kamis_rows)
@@ -400,12 +471,20 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, manual, st
         if price <= 0 or qty <= 0:
             problems.append(f'{iid}: manual price or qty not positive')
             continue
-        entry = {'src': 'manual', 'asOf': row['checked_on'][:7], 'where': row['where'], 'url': row['url'],
+        group = (row.get('cpi_group') or '').strip()
+        if group not in CPI_GROUPS:
+            problems.append(f'{iid}: cpi_group {group!r} not one of {CPI_GROUPS}')
+        checked = row['checked_on'][:7]
+        factor, cpi_month = cpi_factor(cpi, group, checked)
+        entry = {'src': 'manual', 'asOf': checked, 'where': row['where'], 'url': row['url'],
                  'detail': row['note'][:60]}
+        if cpi_month:
+            entry.update(adjusted=cpi_month, factor=round(factor, 4))
+        scaled = (lambda x: max(10, int(round(x * factor / 10)) * 10)) if cpi_month else won
         if unit in ('g', 'ml'):
-            entry.update(per100g=won(price / qty * 100), packGrams=round(qty))
+            entry.update(per100g=scaled(price / qty * 100), packGrams=round(qty))
         elif unit == 'piece':
-            entry.update(perPiece=won(price / qty), packPieces=round(qty))
+            entry.update(perPiece=scaled(price / qty), packPieces=round(qty))
         else:
             problems.append(f'{iid}: manual unit {unit!r}')
             continue
@@ -420,7 +499,8 @@ def build(chamga_rows, chamga_name, kamis_rows, kamis_as_of, mapping, manual, st
                       else f'https://www.data.go.kr/data/{KAMIS_PK}/fileData.do'},
             'chamga': {'name': '한국소비자원 참가격 생필품 가격', 'file': chamga_name, 'regional': bool(store_region),
                        'url': f'https://www.data.go.kr/data/{CHAMGA_PK}/fileData.do'},
-            'manual': {'name': '직접 조사 (판매처와 조사일은 재료마다 표시)'},
+            'manual': {'name': '직접 조사 (판매처와 조사일은 재료마다 표시)' + (
+                f' · 물가 반영: 국가데이터처 품목성질별 소비자물가지수 (KOSIS {KOSIS_TABLE})' if cpi else '')},
         },
         'items': dict(sorted(items.items())),
     }, problems
@@ -475,8 +555,9 @@ def main():
             print(f'warning: 참가격 store API failed, no 참가격 regions: {e}', file=sys.stderr)
     mapping = read_rows(os.path.join(HERE, 'mapping.csv'))
     manual = [r for p in sorted(glob.glob(os.path.join(HERE, 'manual*.csv'))) for r in read_rows(p)]
+    cpi = load_cpi(os.environ.get('KOSIS_API_KEY', '').strip())
     result, problems = build(read_csv(chamga_raw), chamga_name, kamis_rows, kamis_as_of, mapping, manual,
-                             store_region, kamis_name, fallback)
+                             store_region, kamis_name, fallback, cpi)
     for p in problems:
         print('warning:', p, file=sys.stderr)
     n = len(result['items'])
@@ -489,7 +570,9 @@ def main():
     for e in result['items'].values():
         by[e['src']] = by.get(e['src'], 0) + 1
     regional = sum(1 for e in result['items'].values() if e.get('regional'))
-    print(f'{n} ingredients priced {by}, {regional} with regional prices -> {a.out}')
+    adjusted = sum(1 for e in result['items'].values() if e.get('adjusted'))
+    print(f'{n} ingredients priced {by}, {regional} with regional prices, {adjusted} hand prices inflation-adjusted'
+          f' -> {a.out}')
 
 
 if __name__ == '__main__':
